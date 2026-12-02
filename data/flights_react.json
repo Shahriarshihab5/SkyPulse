@@ -1,0 +1,3780 @@
+{
+  "generatedAt": "2026-11-25T11:41:13",
+  "airlines": [
+    {
+      "airline_id": "UBG",
+      "airline_name": "US-Bangla Airlines",
+      "iata_code": "BS",
+      "icao_code": "UBG",
+      "fleet_size": 24,
+      "primary_aircraft": "ATR 72-600 / B737-800 / A330-300",
+      "brand_color_hex": "#0052A5",
+      "accent_color_hex": "#E31837",
+      "headquarters": "Dhaka, Bangladesh"
+    },
+    {
+      "airline_id": "AWA",
+      "airline_name": "Air Astra",
+      "iata_code": "2A",
+      "icao_code": "AWA",
+      "fleet_size": 6,
+      "primary_aircraft": "ATR 72-600",
+      "brand_color_hex": "#00A8E8",
+      "accent_color_hex": "#003459",
+      "headquarters": "Dhaka, Bangladesh"
+    },
+    {
+      "airline_id": "NVQ",
+      "airline_name": "NOVOAIR",
+      "iata_code": "VQ",
+      "icao_code": "NVQ",
+      "fleet_size": 5,
+      "primary_aircraft": "ATR 72-500 / ATR 72-600",
+      "brand_color_hex": "#F58220",
+      "accent_color_hex": "#1B365D",
+      "headquarters": "Dhaka, Bangladesh"
+    }
+  ],
+  "airports": [
+    {
+      "iata_code": "DAC",
+      "airport_name": "Hazrat Shahjalal International Airport",
+      "city": "Dhaka",
+      "country": "Bangladesh",
+      "region_type": "Domestic",
+      "latitude": 23.8433,
+      "longitude": 90.3978
+    },
+    {
+      "iata_code": "CGP",
+      "airport_name": "Shah Amanat International Airport",
+      "city": "Chattogram",
+      "country": "Bangladesh",
+      "region_type": "Domestic",
+      "latitude": 22.2496,
+      "longitude": 91.8133
+    },
+    {
+      "iata_code": "CXB",
+      "airport_name": "Cox's Bazar Airport",
+      "city": "Cox's Bazar",
+      "country": "Bangladesh",
+      "region_type": "Domestic",
+      "latitude": 21.4522,
+      "longitude": 91.9639
+    },
+    {
+      "iata_code": "ZYL",
+      "airport_name": "Osmani International Airport",
+      "city": "Sylhet",
+      "country": "Bangladesh",
+      "region_type": "Domestic",
+      "latitude": 24.9632,
+      "longitude": 91.8668
+    },
+    {
+      "iata_code": "SPD",
+      "airport_name": "Saidpur Airport",
+      "city": "Saidpur",
+      "country": "Bangladesh",
+      "region_type": "Domestic",
+      "latitude": 25.7592,
+      "longitude": 88.9089
+    },
+    {
+      "iata_code": "JSR",
+      "airport_name": "Jashore Airport",
+      "city": "Jashore",
+      "country": "Bangladesh",
+      "region_type": "Domestic",
+      "latitude": 23.1838,
+      "longitude": 89.1608
+    },
+    {
+      "iata_code": "RJH",
+      "airport_name": "Shah Makhdum Airport",
+      "city": "Rajshahi",
+      "country": "Bangladesh",
+      "region_type": "Domestic",
+      "latitude": 24.4372,
+      "longitude": 88.6165
+    },
+    {
+      "iata_code": "BZL",
+      "airport_name": "Barishal Airport",
+      "city": "Barishal",
+      "country": "Bangladesh",
+      "region_type": "Domestic",
+      "latitude": 22.801,
+      "longitude": 90.3012
+    },
+    {
+      "iata_code": "CCU",
+      "airport_name": "Netaji Subhas Chandra Bose International",
+      "city": "Kolkata",
+      "country": "India",
+      "region_type": "International",
+      "latitude": 22.6547,
+      "longitude": 88.4467
+    },
+    {
+      "iata_code": "MAA",
+      "airport_name": "Chennai International Airport",
+      "city": "Chennai",
+      "country": "India",
+      "region_type": "International",
+      "latitude": 12.9941,
+      "longitude": 80.1709
+    },
+    {
+      "iata_code": "MLE",
+      "airport_name": "Velana International Airport",
+      "city": "Mal\u00e9",
+      "country": "Maldives",
+      "region_type": "International",
+      "latitude": 4.1918,
+      "longitude": 73.5291
+    },
+    {
+      "iata_code": "MCT",
+      "airport_name": "Muscat International Airport",
+      "city": "Muscat",
+      "country": "Oman",
+      "region_type": "International",
+      "latitude": 23.5933,
+      "longitude": 58.2844
+    },
+    {
+      "iata_code": "DOH",
+      "airport_name": "Hamad International Airport",
+      "city": "Doha",
+      "country": "Qatar",
+      "region_type": "International",
+      "latitude": 25.2731,
+      "longitude": 51.6081
+    },
+    {
+      "iata_code": "DXB",
+      "airport_name": "Dubai International Airport",
+      "city": "Dubai",
+      "country": "UAE",
+      "region_type": "International",
+      "latitude": 25.2532,
+      "longitude": 55.3657
+    },
+    {
+      "iata_code": "SHJ",
+      "airport_name": "Sharjah International Airport",
+      "city": "Sharjah",
+      "country": "UAE",
+      "region_type": "International",
+      "latitude": 25.3286,
+      "longitude": 55.5172
+    },
+    {
+      "iata_code": "AUH",
+      "airport_name": "Zayed International Airport",
+      "city": "Abu Dhabi",
+      "country": "UAE",
+      "region_type": "International",
+      "latitude": 24.433,
+      "longitude": 54.6511
+    },
+    {
+      "iata_code": "JED",
+      "airport_name": "King Abdulaziz International Airport",
+      "city": "Jeddah",
+      "country": "Saudi Arabia",
+      "region_type": "International",
+      "latitude": 21.6796,
+      "longitude": 39.1565
+    },
+    {
+      "iata_code": "RUH",
+      "airport_name": "King Khalid International Airport",
+      "city": "Riyadh",
+      "country": "Saudi Arabia",
+      "region_type": "International",
+      "latitude": 24.9576,
+      "longitude": 46.6988
+    },
+    {
+      "iata_code": "KUL",
+      "airport_name": "Kuala Lumpur International Airport",
+      "city": "Kuala Lumpur",
+      "country": "Malaysia",
+      "region_type": "International",
+      "latitude": 2.7456,
+      "longitude": 101.7072
+    },
+    {
+      "iata_code": "SIN",
+      "airport_name": "Singapore Changi Airport",
+      "city": "Singapore",
+      "country": "Singapore",
+      "region_type": "International",
+      "latitude": 1.3644,
+      "longitude": 103.9915
+    },
+    {
+      "iata_code": "BKK",
+      "airport_name": "Suvarnabhumi Airport",
+      "city": "Bangkok",
+      "country": "Thailand",
+      "region_type": "International",
+      "latitude": 13.69,
+      "longitude": 100.7501
+    },
+    {
+      "iata_code": "CAN",
+      "airport_name": "Guangzhou Baiyun International Airport",
+      "city": "Guangzhou",
+      "country": "China",
+      "region_type": "International",
+      "latitude": 23.3924,
+      "longitude": 113.2988
+    }
+  ],
+  "flights": [
+    {
+      "id": "2026-11-01-BS201-DACCGP",
+      "flightNumber": "BS201",
+      "airlineId": "UBG",
+      "airlineName": "US-Bangla Airlines",
+      "color": "#0052A5",
+      "routeCode": "DAC-CGP",
+      "routeType": "Domestic",
+      "origin": "DAC",
+      "originCity": "Dhaka",
+      "originCoords": [
+        90.3978,
+        23.8433
+      ],
+      "dest": "CGP",
+      "destCity": "Chattogram",
+      "destCoords": [
+        91.8133,
+        22.2496
+      ],
+      "aircraft": "ATR 72-600",
+      "passengers": 51,
+      "capacity": 72,
+      "fareBdt": 4570,
+      "depMins": 460,
+      "durationMins": 55,
+      "depTime": "07:40",
+      "arrTime": "08:35",
+      "status": "On Time"
+    },
+    {
+      "id": "2026-11-01-BS202-CGPDAC",
+      "flightNumber": "BS202",
+      "airlineId": "UBG",
+      "airlineName": "US-Bangla Airlines",
+      "color": "#0052A5",
+      "routeCode": "CGP-DAC",
+      "routeType": "Domestic",
+      "origin": "CGP",
+      "originCity": "Chattogram",
+      "originCoords": [
+        91.8133,
+        22.2496
+      ],
+      "dest": "DAC",
+      "destCity": "Dhaka",
+      "destCoords": [
+        90.3978,
+        23.8433
+      ],
+      "aircraft": "ATR 72-600",
+      "passengers": 59,
+      "capacity": 72,
+      "fareBdt": 5300,
+      "depMins": 547,
+      "durationMins": 55,
+      "depTime": "09:07",
+      "arrTime": "10:02",
+      "status": "On Time"
+    },
+    {
+      "id": "2026-11-01-BS203-DACCGP",
+      "flightNumber": "BS203",
+      "airlineId": "UBG",
+      "airlineName": "US-Bangla Airlines",
+      "color": "#0052A5",
+      "routeCode": "DAC-CGP",
+      "routeType": "Domestic",
+      "origin": "DAC",
+      "originCity": "Dhaka",
+      "originCoords": [
+        90.3978,
+        23.8433
+      ],
+      "dest": "CGP",
+      "destCity": "Chattogram",
+      "destCoords": [
+        91.8133,
+        22.2496
+      ],
+      "aircraft": "ATR 72-600",
+      "passengers": 47,
+      "capacity": 72,
+      "fareBdt": 4570,
+      "depMins": 605,
+      "durationMins": 55,
+      "depTime": "10:05",
+      "arrTime": "11:00",
+      "status": "On Time"
+    },
+    {
+      "id": "2026-11-01-BS204-CGPDAC",
+      "flightNumber": "BS204",
+      "airlineId": "UBG",
+      "airlineName": "US-Bangla Airlines",
+      "color": "#0052A5",
+      "routeCode": "CGP-DAC",
+      "routeType": "Domestic",
+      "origin": "CGP",
+      "originCity": "Chattogram",
+      "originCoords": [
+        91.8133,
+        22.2496
+      ],
+      "dest": "DAC",
+      "destCity": "Dhaka",
+      "destCoords": [
+        90.3978,
+        23.8433
+      ],
+      "aircraft": "ATR 72-600",
+      "passengers": 47,
+      "capacity": 72,
+      "fareBdt": 4550,
+      "depMins": 757,
+      "durationMins": 55,
+      "depTime": "12:37",
+      "arrTime": "13:32",
+      "status": "On Time"
+    },
+    {
+      "id": "2026-11-01-BS205-DACCGP",
+      "flightNumber": "BS205",
+      "airlineId": "UBG",
+      "airlineName": "US-Bangla Airlines",
+      "color": "#0052A5",
+      "routeCode": "DAC-CGP",
+      "routeType": "Domestic",
+      "origin": "DAC",
+      "originCity": "Dhaka",
+      "originCoords": [
+        90.3978,
+        23.8433
+      ],
+      "dest": "CGP",
+      "destCity": "Chattogram",
+      "destCoords": [
+        91.8133,
+        22.2496
+      ],
+      "aircraft": "ATR 72-600",
+      "passengers": 50,
+      "capacity": 72,
+      "fareBdt": 4960,
+      "depMins": 821,
+      "durationMins": 55,
+      "depTime": "13:41",
+      "arrTime": "14:36",
+      "status": "On Time"
+    },
+    {
+      "id": "2026-11-01-BS206-CGPDAC",
+      "flightNumber": "BS206",
+      "airlineId": "UBG",
+      "airlineName": "US-Bangla Airlines",
+      "color": "#0052A5",
+      "routeCode": "CGP-DAC",
+      "routeType": "Domestic",
+      "origin": "CGP",
+      "originCity": "Chattogram",
+      "originCoords": [
+        91.8133,
+        22.2496
+      ],
+      "dest": "DAC",
+      "destCity": "Dhaka",
+      "destCoords": [
+        90.3978,
+        23.8433
+      ],
+      "aircraft": "ATR 72-600",
+      "passengers": 61,
+      "capacity": 72,
+      "fareBdt": 4500,
+      "depMins": 944,
+      "durationMins": 55,
+      "depTime": "15:44",
+      "arrTime": "16:49",
+      "status": "On Time"
+    },
+    {
+      "id": "2026-11-01-BS207-DACCGP",
+      "flightNumber": "BS207",
+      "airlineId": "UBG",
+      "airlineName": "US-Bangla Airlines",
+      "color": "#0052A5",
+      "routeCode": "DAC-CGP",
+      "routeType": "Domestic",
+      "origin": "DAC",
+      "originCity": "Dhaka",
+      "originCoords": [
+        90.3978,
+        23.8433
+      ],
+      "dest": "CGP",
+      "destCity": "Chattogram",
+      "destCoords": [
+        91.8133,
+        22.2496
+      ],
+      "aircraft": "ATR 72-600",
+      "passengers": 50,
+      "capacity": 72,
+      "fareBdt": 5150,
+      "depMins": 987,
+      "durationMins": 55,
+      "depTime": "16:27",
+      "arrTime": "17:22",
+      "status": "On Time"
+    },
+    {
+      "id": "2026-11-01-BS208-CGPDAC",
+      "flightNumber": "BS208",
+      "airlineId": "UBG",
+      "airlineName": "US-Bangla Airlines",
+      "color": "#0052A5",
+      "routeCode": "CGP-DAC",
+      "routeType": "Domestic",
+      "origin": "CGP",
+      "originCity": "Chattogram",
+      "originCoords": [
+        91.8133,
+        22.2496
+      ],
+      "dest": "DAC",
+      "destCity": "Dhaka",
+      "destCoords": [
+        90.3978,
+        23.8433
+      ],
+      "aircraft": "ATR 72-600",
+      "passengers": 53,
+      "capacity": 72,
+      "fareBdt": 4720,
+      "depMins": 1101,
+      "durationMins": 55,
+      "depTime": "18:21",
+      "arrTime": "19:16",
+      "status": "On Time"
+    },
+    {
+      "id": "2026-11-01-BS209-DACCGP",
+      "flightNumber": "BS209",
+      "airlineId": "UBG",
+      "airlineName": "US-Bangla Airlines",
+      "color": "#0052A5",
+      "routeCode": "DAC-CGP",
+      "routeType": "Domestic",
+      "origin": "DAC",
+      "originCity": "Dhaka",
+      "originCoords": [
+        90.3978,
+        23.8433
+      ],
+      "dest": "CGP",
+      "destCity": "Chattogram",
+      "destCoords": [
+        91.8133,
+        22.2496
+      ],
+      "aircraft": "ATR 72-600",
+      "passengers": 47,
+      "capacity": 72,
+      "fareBdt": 4830,
+      "depMins": 1162,
+      "durationMins": 55,
+      "depTime": "19:22",
+      "arrTime": "20:17",
+      "status": "On Time"
+    },
+    {
+      "id": "2026-11-01-BS210-CGPDAC",
+      "flightNumber": "BS210",
+      "airlineId": "UBG",
+      "airlineName": "US-Bangla Airlines",
+      "color": "#0052A5",
+      "routeCode": "CGP-DAC",
+      "routeType": "Domestic",
+      "origin": "CGP",
+      "originCity": "Chattogram",
+      "originCoords": [
+        91.8133,
+        22.2496
+      ],
+      "dest": "DAC",
+      "destCity": "Dhaka",
+      "destCoords": [
+        90.3978,
+        23.8433
+      ],
+      "aircraft": "ATR 72-600",
+      "passengers": 64,
+      "capacity": 72,
+      "fareBdt": 4410,
+      "depMins": 1298,
+      "durationMins": 55,
+      "depTime": "21:38",
+      "arrTime": "22:33",
+      "status": "On Time"
+    },
+    {
+      "id": "2026-11-01-BS211-DACCXB",
+      "flightNumber": "BS211",
+      "airlineId": "UBG",
+      "airlineName": "US-Bangla Airlines",
+      "color": "#0052A5",
+      "routeCode": "DAC-CXB",
+      "routeType": "Domestic",
+      "origin": "DAC",
+      "originCity": "Dhaka",
+      "originCoords": [
+        90.3978,
+        23.8433
+      ],
+      "dest": "CXB",
+      "destCity": "Cox's Bazar",
+      "destCoords": [
+        91.9639,
+        21.4522
+      ],
+      "aircraft": "Boeing 737-800",
+      "passengers": 143,
+      "capacity": 164,
+      "fareBdt": 6010,
+      "depMins": 498,
+      "durationMins": 65,
+      "depTime": "08:18",
+      "arrTime": "09:23",
+      "status": "On Time"
+    },
+    {
+      "id": "2026-11-01-BS212-CXBDAC",
+      "flightNumber": "BS212",
+      "airlineId": "UBG",
+      "airlineName": "US-Bangla Airlines",
+      "color": "#0052A5",
+      "routeCode": "CXB-DAC",
+      "routeType": "Domestic",
+      "origin": "CXB",
+      "originCity": "Cox's Bazar",
+      "originCoords": [
+        91.9639,
+        21.4522
+      ],
+      "dest": "DAC",
+      "destCity": "Dhaka",
+      "destCoords": [
+        90.3978,
+        23.8433
+      ],
+      "aircraft": "Boeing 737-800",
+      "passengers": 107,
+      "capacity": 164,
+      "fareBdt": 5560,
+      "depMins": 640,
+      "durationMins": 65,
+      "depTime": "10:40",
+      "arrTime": "11:45",
+      "status": "On Time"
+    },
+    {
+      "id": "2026-11-01-BS213-DACCXB",
+      "flightNumber": "BS213",
+      "airlineId": "UBG",
+      "airlineName": "US-Bangla Airlines",
+      "color": "#0052A5",
+      "routeCode": "DAC-CXB",
+      "routeType": "Domestic",
+      "origin": "DAC",
+      "originCity": "Dhaka",
+      "originCoords": [
+        90.3978,
+        23.8433
+      ],
+      "dest": "CXB",
+      "destCity": "Cox's Bazar",
+      "destCoords": [
+        91.9639,
+        21.4522
+      ],
+      "aircraft": "Boeing 737-800",
+      "passengers": 122,
+      "capacity": 164,
+      "fareBdt": 5850,
+      "depMins": 678,
+      "durationMins": 65,
+      "depTime": "11:18",
+      "arrTime": "12:33",
+      "status": "On Time"
+    },
+    {
+      "id": "2026-11-01-BS214-CXBDAC",
+      "flightNumber": "BS214",
+      "airlineId": "UBG",
+      "airlineName": "US-Bangla Airlines",
+      "color": "#0052A5",
+      "routeCode": "CXB-DAC",
+      "routeType": "Domestic",
+      "origin": "CXB",
+      "originCity": "Cox's Bazar",
+      "originCoords": [
+        91.9639,
+        21.4522
+      ],
+      "dest": "DAC",
+      "destCity": "Dhaka",
+      "destCoords": [
+        90.3978,
+        23.8433
+      ],
+      "aircraft": "Boeing 737-800",
+      "passengers": 121,
+      "capacity": 164,
+      "fareBdt": 5530,
+      "depMins": 785,
+      "durationMins": 65,
+      "depTime": "13:05",
+      "arrTime": "14:25",
+      "status": "Delayed"
+    },
+    {
+      "id": "2026-11-01-BS215-DACCXB",
+      "flightNumber": "BS215",
+      "airlineId": "UBG",
+      "airlineName": "US-Bangla Airlines",
+      "color": "#0052A5",
+      "routeCode": "DAC-CXB",
+      "routeType": "Domestic",
+      "origin": "DAC",
+      "originCity": "Dhaka",
+      "originCoords": [
+        90.3978,
+        23.8433
+      ],
+      "dest": "CXB",
+      "destCity": "Cox's Bazar",
+      "destCoords": [
+        91.9639,
+        21.4522
+      ],
+      "aircraft": "Boeing 737-800",
+      "passengers": 108,
+      "capacity": 164,
+      "fareBdt": 6090,
+      "depMins": 857,
+      "durationMins": 65,
+      "depTime": "14:17",
+      "arrTime": "16:07",
+      "status": "Delayed"
+    },
+    {
+      "id": "2026-11-01-BS216-CXBDAC",
+      "flightNumber": "BS216",
+      "airlineId": "UBG",
+      "airlineName": "US-Bangla Airlines",
+      "color": "#0052A5",
+      "routeCode": "CXB-DAC",
+      "routeType": "Domestic",
+      "origin": "CXB",
+      "originCity": "Cox's Bazar",
+      "originCoords": [
+        91.9639,
+        21.4522
+      ],
+      "dest": "DAC",
+      "destCity": "Dhaka",
+      "destCoords": [
+        90.3978,
+        23.8433
+      ],
+      "aircraft": "Boeing 737-800",
+      "passengers": 116,
+      "capacity": 164,
+      "fareBdt": 5860,
+      "depMins": 1004,
+      "durationMins": 65,
+      "depTime": "16:44",
+      "arrTime": "17:49",
+      "status": "On Time"
+    },
+    {
+      "id": "2026-11-01-BS217-DACCXB",
+      "flightNumber": "BS217",
+      "airlineId": "UBG",
+      "airlineName": "US-Bangla Airlines",
+      "color": "#0052A5",
+      "routeCode": "DAC-CXB",
+      "routeType": "Domestic",
+      "origin": "DAC",
+      "originCity": "Dhaka",
+      "originCoords": [
+        90.3978,
+        23.8433
+      ],
+      "dest": "CXB",
+      "destCity": "Cox's Bazar",
+      "destCoords": [
+        91.9639,
+        21.4522
+      ],
+      "aircraft": "Boeing 737-800",
+      "passengers": 115,
+      "capacity": 164,
+      "fareBdt": 5680,
+      "depMins": 1037,
+      "durationMins": 65,
+      "depTime": "17:17",
+      "arrTime": "18:22",
+      "status": "On Time"
+    },
+    {
+      "id": "2026-11-01-BS218-CXBDAC",
+      "flightNumber": "BS218",
+      "airlineId": "UBG",
+      "airlineName": "US-Bangla Airlines",
+      "color": "#0052A5",
+      "routeCode": "CXB-DAC",
+      "routeType": "Domestic",
+      "origin": "CXB",
+      "originCity": "Cox's Bazar",
+      "originCoords": [
+        91.9639,
+        21.4522
+      ],
+      "dest": "DAC",
+      "destCity": "Dhaka",
+      "destCoords": [
+        90.3978,
+        23.8433
+      ],
+      "aircraft": "Boeing 737-800",
+      "passengers": 107,
+      "capacity": 164,
+      "fareBdt": 6340,
+      "depMins": 1180,
+      "durationMins": 65,
+      "depTime": "19:40",
+      "arrTime": "20:45",
+      "status": "On Time"
+    },
+    {
+      "id": "2026-11-01-BS219-DACZYL",
+      "flightNumber": "BS219",
+      "airlineId": "UBG",
+      "airlineName": "US-Bangla Airlines",
+      "color": "#0052A5",
+      "routeCode": "DAC-ZYL",
+      "routeType": "Domestic",
+      "origin": "DAC",
+      "originCity": "Dhaka",
+      "originCoords": [
+        90.3978,
+        23.8433
+      ],
+      "dest": "ZYL",
+      "destCity": "Sylhet",
+      "destCoords": [
+        91.8668,
+        24.9632
+      ],
+      "aircraft": "ATR 72-600",
+      "passengers": 50,
+      "capacity": 72,
+      "fareBdt": 5220,
+      "depMins": 440,
+      "durationMins": 50,
+      "depTime": "07:20",
+      "arrTime": "08:10",
+      "status": "On Time"
+    },
+    {
+      "id": "2026-11-01-BS220-ZYLDAC",
+      "flightNumber": "BS220",
+      "airlineId": "UBG",
+      "airlineName": "US-Bangla Airlines",
+      "color": "#0052A5",
+      "routeCode": "ZYL-DAC",
+      "routeType": "Domestic",
+      "origin": "ZYL",
+      "originCity": "Sylhet",
+      "originCoords": [
+        91.8668,
+        24.9632
+      ],
+      "dest": "DAC",
+      "destCity": "Dhaka",
+      "destCoords": [
+        90.3978,
+        23.8433
+      ],
+      "aircraft": "ATR 72-600",
+      "passengers": 50,
+      "capacity": 72,
+      "fareBdt": 4750,
+      "depMins": 565,
+      "durationMins": 50,
+      "depTime": "09:25",
+      "arrTime": "10:35",
+      "status": "Delayed"
+    },
+    {
+      "id": "2026-11-01-BS221-DACZYL",
+      "flightNumber": "BS221",
+      "airlineId": "UBG",
+      "airlineName": "US-Bangla Airlines",
+      "color": "#0052A5",
+      "routeCode": "DAC-ZYL",
+      "routeType": "Domestic",
+      "origin": "DAC",
+      "originCity": "Dhaka",
+      "originCoords": [
+        90.3978,
+        23.8433
+      ],
+      "dest": "ZYL",
+      "destCity": "Sylhet",
+      "destCoords": [
+        91.8668,
+        24.9632
+      ],
+      "aircraft": "ATR 72-600",
+      "passengers": 49,
+      "capacity": 72,
+      "fareBdt": 5010,
+      "depMins": 821,
+      "durationMins": 50,
+      "depTime": "13:41",
+      "arrTime": "14:31",
+      "status": "On Time"
+    },
+    {
+      "id": "2026-11-01-BS222-ZYLDAC",
+      "flightNumber": "BS222",
+      "airlineId": "UBG",
+      "airlineName": "US-Bangla Airlines",
+      "color": "#0052A5",
+      "routeCode": "ZYL-DAC",
+      "routeType": "Domestic",
+      "origin": "ZYL",
+      "originCity": "Sylhet",
+      "originCoords": [
+        91.8668,
+        24.9632
+      ],
+      "dest": "DAC",
+      "destCity": "Dhaka",
+      "destCoords": [
+        90.3978,
+        23.8433
+      ],
+      "aircraft": "ATR 72-600",
+      "passengers": 61,
+      "capacity": 72,
+      "fareBdt": 4680,
+      "depMins": 929,
+      "durationMins": 50,
+      "depTime": "15:29",
+      "arrTime": "16:19",
+      "status": "On Time"
+    },
+    {
+      "id": "2026-11-01-BS223-DACZYL",
+      "flightNumber": "BS223",
+      "airlineId": "UBG",
+      "airlineName": "US-Bangla Airlines",
+      "color": "#0052A5",
+      "routeCode": "DAC-ZYL",
+      "routeType": "Domestic",
+      "origin": "DAC",
+      "originCity": "Dhaka",
+      "originCoords": [
+        90.3978,
+        23.8433
+      ],
+      "dest": "ZYL",
+      "destCity": "Sylhet",
+      "destCoords": [
+        91.8668,
+        24.9632
+      ],
+      "aircraft": "ATR 72-600",
+      "passengers": 65,
+      "capacity": 72,
+      "fareBdt": 4370,
+      "depMins": 1117,
+      "durationMins": 50,
+      "depTime": "18:37",
+      "arrTime": "19:27",
+      "status": "On Time"
+    },
+    {
+      "id": "2026-11-01-BS224-ZYLDAC",
+      "flightNumber": "BS224",
+      "airlineId": "UBG",
+      "airlineName": "US-Bangla Airlines",
+      "color": "#0052A5",
+      "routeCode": "ZYL-DAC",
+      "routeType": "Domestic",
+      "origin": "ZYL",
+      "originCity": "Sylhet",
+      "originCoords": [
+        91.8668,
+        24.9632
+      ],
+      "dest": "DAC",
+      "destCity": "Dhaka",
+      "destCoords": [
+        90.3978,
+        23.8433
+      ],
+      "aircraft": "ATR 72-600",
+      "passengers": 61,
+      "capacity": 72,
+      "fareBdt": 5130,
+      "depMins": 1225,
+      "durationMins": 50,
+      "depTime": "20:25",
+      "arrTime": "21:15",
+      "status": "On Time"
+    },
+    {
+      "id": "2026-11-01-BS225-DACSPD",
+      "flightNumber": "BS225",
+      "airlineId": "UBG",
+      "airlineName": "US-Bangla Airlines",
+      "color": "#0052A5",
+      "routeCode": "DAC-SPD",
+      "routeType": "Domestic",
+      "origin": "DAC",
+      "originCity": "Dhaka",
+      "originCoords": [
+        90.3978,
+        23.8433
+      ],
+      "dest": "SPD",
+      "destCity": "Saidpur",
+      "destCoords": [
+        88.9089,
+        25.7592
+      ],
+      "aircraft": "ATR 72-600",
+      "passengers": 59,
+      "capacity": 72,
+      "fareBdt": 5210,
+      "depMins": 429,
+      "durationMins": 60,
+      "depTime": "07:09",
+      "arrTime": "08:09",
+      "status": "On Time"
+    },
+    {
+      "id": "2026-11-01-BS226-SPDDAC",
+      "flightNumber": "BS226",
+      "airlineId": "UBG",
+      "airlineName": "US-Bangla Airlines",
+      "color": "#0052A5",
+      "routeCode": "SPD-DAC",
+      "routeType": "Domestic",
+      "origin": "SPD",
+      "originCity": "Saidpur",
+      "originCoords": [
+        88.9089,
+        25.7592
+      ],
+      "dest": "DAC",
+      "destCity": "Dhaka",
+      "destCoords": [
+        90.3978,
+        23.8433
+      ],
+      "aircraft": "ATR 72-600",
+      "passengers": 58,
+      "capacity": 72,
+      "fareBdt": 5060,
+      "depMins": 580,
+      "durationMins": 60,
+      "depTime": "09:40",
+      "arrTime": "10:40",
+      "status": "On Time"
+    },
+    {
+      "id": "2026-11-01-BS227-DACSPD",
+      "flightNumber": "BS227",
+      "airlineId": "UBG",
+      "airlineName": "US-Bangla Airlines",
+      "color": "#0052A5",
+      "routeCode": "DAC-SPD",
+      "routeType": "Domestic",
+      "origin": "DAC",
+      "originCity": "Dhaka",
+      "originCoords": [
+        90.3978,
+        23.8433
+      ],
+      "dest": "SPD",
+      "destCity": "Saidpur",
+      "destCoords": [
+        88.9089,
+        25.7592
+      ],
+      "aircraft": "ATR 72-600",
+      "passengers": 59,
+      "capacity": 72,
+      "fareBdt": 4660,
+      "depMins": 676,
+      "durationMins": 60,
+      "depTime": "11:16",
+      "arrTime": "12:26",
+      "status": "On Time"
+    },
+    {
+      "id": "2026-11-01-BS228-SPDDAC",
+      "flightNumber": "BS228",
+      "airlineId": "UBG",
+      "airlineName": "US-Bangla Airlines",
+      "color": "#0052A5",
+      "routeCode": "SPD-DAC",
+      "routeType": "Domestic",
+      "origin": "SPD",
+      "originCity": "Saidpur",
+      "originCoords": [
+        88.9089,
+        25.7592
+      ],
+      "dest": "DAC",
+      "destCity": "Dhaka",
+      "destCoords": [
+        90.3978,
+        23.8433
+      ],
+      "aircraft": "ATR 72-600",
+      "passengers": 61,
+      "capacity": 72,
+      "fareBdt": 4920,
+      "depMins": 815,
+      "durationMins": 60,
+      "depTime": "13:35",
+      "arrTime": "14:55",
+      "status": "Delayed"
+    },
+    {
+      "id": "2026-11-01-BS229-DACSPD",
+      "flightNumber": "BS229",
+      "airlineId": "UBG",
+      "airlineName": "US-Bangla Airlines",
+      "color": "#0052A5",
+      "routeCode": "DAC-SPD",
+      "routeType": "Domestic",
+      "origin": "DAC",
+      "originCity": "Dhaka",
+      "originCoords": [
+        90.3978,
+        23.8433
+      ],
+      "dest": "SPD",
+      "destCity": "Saidpur",
+      "destCoords": [
+        88.9089,
+        25.7592
+      ],
+      "aircraft": "ATR 72-600",
+      "passengers": 46,
+      "capacity": 72,
+      "fareBdt": 5350,
+      "depMins": 918,
+      "durationMins": 60,
+      "depTime": "15:18",
+      "arrTime": "16:18",
+      "status": "On Time"
+    },
+    {
+      "id": "2026-11-01-BS230-SPDDAC",
+      "flightNumber": "BS230",
+      "airlineId": "UBG",
+      "airlineName": "US-Bangla Airlines",
+      "color": "#0052A5",
+      "routeCode": "SPD-DAC",
+      "routeType": "Domestic",
+      "origin": "SPD",
+      "originCity": "Saidpur",
+      "originCoords": [
+        88.9089,
+        25.7592
+      ],
+      "dest": "DAC",
+      "destCity": "Dhaka",
+      "destCoords": [
+        90.3978,
+        23.8433
+      ],
+      "aircraft": "ATR 72-600",
+      "passengers": 65,
+      "capacity": 72,
+      "fareBdt": 5400,
+      "depMins": 1047,
+      "durationMins": 60,
+      "depTime": "17:27",
+      "arrTime": "18:27",
+      "status": "On Time"
+    },
+    {
+      "id": "2026-11-01-BS231-DACSPD",
+      "flightNumber": "BS231",
+      "airlineId": "UBG",
+      "airlineName": "US-Bangla Airlines",
+      "color": "#0052A5",
+      "routeCode": "DAC-SPD",
+      "routeType": "Domestic",
+      "origin": "DAC",
+      "originCity": "Dhaka",
+      "originCoords": [
+        90.3978,
+        23.8433
+      ],
+      "dest": "SPD",
+      "destCity": "Saidpur",
+      "destCoords": [
+        88.9089,
+        25.7592
+      ],
+      "aircraft": "ATR 72-600",
+      "passengers": 62,
+      "capacity": 72,
+      "fareBdt": 5110,
+      "depMins": 1112,
+      "durationMins": 60,
+      "depTime": "18:32",
+      "arrTime": "19:52",
+      "status": "Delayed"
+    },
+    {
+      "id": "2026-11-01-BS232-SPDDAC",
+      "flightNumber": "BS232",
+      "airlineId": "UBG",
+      "airlineName": "US-Bangla Airlines",
+      "color": "#0052A5",
+      "routeCode": "SPD-DAC",
+      "routeType": "Domestic",
+      "origin": "SPD",
+      "originCity": "Saidpur",
+      "originCoords": [
+        88.9089,
+        25.7592
+      ],
+      "dest": "DAC",
+      "destCity": "Dhaka",
+      "destCoords": [
+        90.3978,
+        23.8433
+      ],
+      "aircraft": "ATR 72-600",
+      "passengers": 53,
+      "capacity": 72,
+      "fareBdt": 4720,
+      "depMins": 1206,
+      "durationMins": 60,
+      "depTime": "20:06",
+      "arrTime": "21:06",
+      "status": "On Time"
+    },
+    {
+      "id": "2026-11-01-BS233-DACJSR",
+      "flightNumber": "BS233",
+      "airlineId": "UBG",
+      "airlineName": "US-Bangla Airlines",
+      "color": "#0052A5",
+      "routeCode": "DAC-JSR",
+      "routeType": "Domestic",
+      "origin": "DAC",
+      "originCity": "Dhaka",
+      "originCoords": [
+        90.3978,
+        23.8433
+      ],
+      "dest": "JSR",
+      "destCity": "Jashore",
+      "destCoords": [
+        89.1608,
+        23.1838
+      ],
+      "aircraft": "ATR 72-600",
+      "passengers": 56,
+      "capacity": 72,
+      "fareBdt": 4130,
+      "depMins": 513,
+      "durationMins": 45,
+      "depTime": "08:33",
+      "arrTime": "09:18",
+      "status": "On Time"
+    },
+    {
+      "id": "2026-11-01-BS234-JSRDAC",
+      "flightNumber": "BS234",
+      "airlineId": "UBG",
+      "airlineName": "US-Bangla Airlines",
+      "color": "#0052A5",
+      "routeCode": "JSR-DAC",
+      "routeType": "Domestic",
+      "origin": "JSR",
+      "originCity": "Jashore",
+      "originCoords": [
+        89.1608,
+        23.1838
+      ],
+      "dest": "DAC",
+      "destCity": "Dhaka",
+      "destCoords": [
+        90.3978,
+        23.8433
+      ],
+      "aircraft": "ATR 72-600",
+      "passengers": 65,
+      "capacity": 72,
+      "fareBdt": 4830,
+      "depMins": 600,
+      "durationMins": 45,
+      "depTime": "10:00",
+      "arrTime": "10:45",
+      "status": "On Time"
+    },
+    {
+      "id": "2026-11-01-BS235-DACJSR",
+      "flightNumber": "BS235",
+      "airlineId": "UBG",
+      "airlineName": "US-Bangla Airlines",
+      "color": "#0052A5",
+      "routeCode": "DAC-JSR",
+      "routeType": "Domestic",
+      "origin": "DAC",
+      "originCity": "Dhaka",
+      "originCoords": [
+        90.3978,
+        23.8433
+      ],
+      "dest": "JSR",
+      "destCity": "Jashore",
+      "destCoords": [
+        89.1608,
+        23.1838
+      ],
+      "aircraft": "ATR 72-600",
+      "passengers": 57,
+      "capacity": 72,
+      "fareBdt": 4100,
+      "depMins": 795,
+      "durationMins": 45,
+      "depTime": "13:15",
+      "arrTime": "14:00",
+      "status": "On Time"
+    },
+    {
+      "id": "2026-11-01-BS236-JSRDAC",
+      "flightNumber": "BS236",
+      "airlineId": "UBG",
+      "airlineName": "US-Bangla Airlines",
+      "color": "#0052A5",
+      "routeCode": "JSR-DAC",
+      "routeType": "Domestic",
+      "origin": "JSR",
+      "originCity": "Jashore",
+      "originCoords": [
+        89.1608,
+        23.1838
+      ],
+      "dest": "DAC",
+      "destCity": "Dhaka",
+      "destCoords": [
+        90.3978,
+        23.8433
+      ],
+      "aircraft": "ATR 72-600",
+      "passengers": 62,
+      "capacity": 72,
+      "fareBdt": 5010,
+      "depMins": 903,
+      "durationMins": 45,
+      "depTime": "15:03",
+      "arrTime": "15:48",
+      "status": "On Time"
+    },
+    {
+      "id": "2026-11-01-BS237-DACJSR",
+      "flightNumber": "BS237",
+      "airlineId": "UBG",
+      "airlineName": "US-Bangla Airlines",
+      "color": "#0052A5",
+      "routeCode": "DAC-JSR",
+      "routeType": "Domestic",
+      "origin": "DAC",
+      "originCity": "Dhaka",
+      "originCoords": [
+        90.3978,
+        23.8433
+      ],
+      "dest": "JSR",
+      "destCity": "Jashore",
+      "destCoords": [
+        89.1608,
+        23.1838
+      ],
+      "aircraft": "ATR 72-600",
+      "passengers": 55,
+      "capacity": 72,
+      "fareBdt": 4570,
+      "depMins": 1054,
+      "durationMins": 45,
+      "depTime": "17:34",
+      "arrTime": "18:19",
+      "status": "On Time"
+    },
+    {
+      "id": "2026-11-01-BS238-JSRDAC",
+      "flightNumber": "BS238",
+      "airlineId": "UBG",
+      "airlineName": "US-Bangla Airlines",
+      "color": "#0052A5",
+      "routeCode": "JSR-DAC",
+      "routeType": "Domestic",
+      "origin": "JSR",
+      "originCity": "Jashore",
+      "originCoords": [
+        89.1608,
+        23.1838
+      ],
+      "dest": "DAC",
+      "destCity": "Dhaka",
+      "destCoords": [
+        90.3978,
+        23.8433
+      ],
+      "aircraft": "ATR 72-600",
+      "passengers": 63,
+      "capacity": 72,
+      "fareBdt": 4450,
+      "depMins": 1148,
+      "durationMins": 45,
+      "depTime": "19:08",
+      "arrTime": "19:53",
+      "status": "On Time"
+    },
+    {
+      "id": "2026-11-01-BS239-DACRJH",
+      "flightNumber": "BS239",
+      "airlineId": "UBG",
+      "airlineName": "US-Bangla Airlines",
+      "color": "#0052A5",
+      "routeCode": "DAC-RJH",
+      "routeType": "Domestic",
+      "origin": "DAC",
+      "originCity": "Dhaka",
+      "originCoords": [
+        90.3978,
+        23.8433
+      ],
+      "dest": "RJH",
+      "destCity": "Rajshahi",
+      "destCoords": [
+        88.6165,
+        24.4372
+      ],
+      "aircraft": "ATR 72-600",
+      "passengers": 59,
+      "capacity": 72,
+      "fareBdt": 4860,
+      "depMins": 553,
+      "durationMins": 50,
+      "depTime": "09:13",
+      "arrTime": "10:03",
+      "status": "On Time"
+    },
+    {
+      "id": "2026-11-01-BS240-RJHDAC",
+      "flightNumber": "BS240",
+      "airlineId": "UBG",
+      "airlineName": "US-Bangla Airlines",
+      "color": "#0052A5",
+      "routeCode": "RJH-DAC",
+      "routeType": "Domestic",
+      "origin": "RJH",
+      "originCity": "Rajshahi",
+      "originCoords": [
+        88.6165,
+        24.4372
+      ],
+      "dest": "DAC",
+      "destCity": "Dhaka",
+      "destCoords": [
+        90.3978,
+        23.8433
+      ],
+      "aircraft": "ATR 72-600",
+      "passengers": 59,
+      "capacity": 72,
+      "fareBdt": 4500,
+      "depMins": 694,
+      "durationMins": 50,
+      "depTime": "11:34",
+      "arrTime": "12:24",
+      "status": "On Time"
+    },
+    {
+      "id": "2026-11-01-BS241-DACRJH",
+      "flightNumber": "BS241",
+      "airlineId": "UBG",
+      "airlineName": "US-Bangla Airlines",
+      "color": "#0052A5",
+      "routeCode": "DAC-RJH",
+      "routeType": "Domestic",
+      "origin": "DAC",
+      "originCity": "Dhaka",
+      "originCoords": [
+        90.3978,
+        23.8433
+      ],
+      "dest": "RJH",
+      "destCity": "Rajshahi",
+      "destCoords": [
+        88.6165,
+        24.4372
+      ],
+      "aircraft": "ATR 72-600",
+      "passengers": 50,
+      "capacity": 72,
+      "fareBdt": 4470,
+      "depMins": 933,
+      "durationMins": 50,
+      "depTime": "15:33",
+      "arrTime": "16:23",
+      "status": "On Time"
+    },
+    {
+      "id": "2026-11-01-BS242-RJHDAC",
+      "flightNumber": "BS242",
+      "airlineId": "UBG",
+      "airlineName": "US-Bangla Airlines",
+      "color": "#0052A5",
+      "routeCode": "RJH-DAC",
+      "routeType": "Domestic",
+      "origin": "RJH",
+      "originCity": "Rajshahi",
+      "originCoords": [
+        88.6165,
+        24.4372
+      ],
+      "dest": "DAC",
+      "destCity": "Dhaka",
+      "destCoords": [
+        90.3978,
+        23.8433
+      ],
+      "aircraft": "ATR 72-600",
+      "passengers": 51,
+      "capacity": 72,
+      "fareBdt": 4350,
+      "depMins": 1048,
+      "durationMins": 50,
+      "depTime": "17:28",
+      "arrTime": "18:18",
+      "status": "On Time"
+    },
+    {
+      "id": "2026-11-01-BS243-CGPCXB",
+      "flightNumber": "BS243",
+      "airlineId": "UBG",
+      "airlineName": "US-Bangla Airlines",
+      "color": "#0052A5",
+      "routeCode": "CGP-CXB",
+      "routeType": "Domestic",
+      "origin": "CGP",
+      "originCity": "Chattogram",
+      "originCoords": [
+        91.8133,
+        22.2496
+      ],
+      "dest": "CXB",
+      "destCity": "Cox's Bazar",
+      "destCoords": [
+        91.9639,
+        21.4522
+      ],
+      "aircraft": "ATR 72-600",
+      "passengers": 51,
+      "capacity": 72,
+      "fareBdt": 4420,
+      "depMins": 724,
+      "durationMins": 35,
+      "depTime": "12:04",
+      "arrTime": "12:39",
+      "status": "On Time"
+    },
+    {
+      "id": "2026-11-01-BS244-CXBCGP",
+      "flightNumber": "BS244",
+      "airlineId": "UBG",
+      "airlineName": "US-Bangla Airlines",
+      "color": "#0052A5",
+      "routeCode": "CXB-CGP",
+      "routeType": "Domestic",
+      "origin": "CXB",
+      "originCity": "Cox's Bazar",
+      "originCoords": [
+        91.9639,
+        21.4522
+      ],
+      "dest": "CGP",
+      "destCity": "Chattogram",
+      "destCoords": [
+        91.8133,
+        22.2496
+      ],
+      "aircraft": "ATR 72-600",
+      "passengers": 56,
+      "capacity": 72,
+      "fareBdt": 3850,
+      "depMins": 885,
+      "durationMins": 35,
+      "depTime": "14:45",
+      "arrTime": "15:30",
+      "status": "On Time"
+    },
+    {
+      "id": "2026-11-01-2A245-DACCXB",
+      "flightNumber": "2A245",
+      "airlineId": "AWA",
+      "airlineName": "Air Astra",
+      "color": "#00A8E8",
+      "routeCode": "DAC-CXB",
+      "routeType": "Domestic",
+      "origin": "DAC",
+      "originCity": "Dhaka",
+      "originCoords": [
+        90.3978,
+        23.8433
+      ],
+      "dest": "CXB",
+      "destCity": "Cox's Bazar",
+      "destCoords": [
+        91.9639,
+        21.4522
+      ],
+      "aircraft": "ATR 72-600",
+      "passengers": 60,
+      "capacity": 72,
+      "fareBdt": 6040,
+      "depMins": 451,
+      "durationMins": 65,
+      "depTime": "07:31",
+      "arrTime": "08:36",
+      "status": "On Time"
+    },
+    {
+      "id": "2026-11-01-2A246-CXBDAC",
+      "flightNumber": "2A246",
+      "airlineId": "AWA",
+      "airlineName": "Air Astra",
+      "color": "#00A8E8",
+      "routeCode": "CXB-DAC",
+      "routeType": "Domestic",
+      "origin": "CXB",
+      "originCity": "Cox's Bazar",
+      "originCoords": [
+        91.9639,
+        21.4522
+      ],
+      "dest": "DAC",
+      "destCity": "Dhaka",
+      "destCoords": [
+        90.3978,
+        23.8433
+      ],
+      "aircraft": "ATR 72-600",
+      "passengers": 51,
+      "capacity": 72,
+      "fareBdt": 5530,
+      "depMins": 553,
+      "durationMins": 65,
+      "depTime": "09:13",
+      "arrTime": "10:18",
+      "status": "On Time"
+    },
+    {
+      "id": "2026-11-01-2A247-DACCXB",
+      "flightNumber": "2A247",
+      "airlineId": "AWA",
+      "airlineName": "Air Astra",
+      "color": "#00A8E8",
+      "routeCode": "DAC-CXB",
+      "routeType": "Domestic",
+      "origin": "DAC",
+      "originCity": "Dhaka",
+      "originCoords": [
+        90.3978,
+        23.8433
+      ],
+      "dest": "CXB",
+      "destCity": "Cox's Bazar",
+      "destCoords": [
+        91.9639,
+        21.4522
+      ],
+      "aircraft": "ATR 72-600",
+      "passengers": 59,
+      "capacity": 72,
+      "fareBdt": 5390,
+      "depMins": 626,
+      "durationMins": 65,
+      "depTime": "10:26",
+      "arrTime": "11:31",
+      "status": "On Time"
+    },
+    {
+      "id": "2026-11-01-2A248-CXBDAC",
+      "flightNumber": "2A248",
+      "airlineId": "AWA",
+      "airlineName": "Air Astra",
+      "color": "#00A8E8",
+      "routeCode": "CXB-DAC",
+      "routeType": "Domestic",
+      "origin": "CXB",
+      "originCity": "Cox's Bazar",
+      "originCoords": [
+        91.9639,
+        21.4522
+      ],
+      "dest": "DAC",
+      "destCity": "Dhaka",
+      "destCoords": [
+        90.3978,
+        23.8433
+      ],
+      "aircraft": "ATR 72-600",
+      "passengers": 63,
+      "capacity": 72,
+      "fareBdt": 5020,
+      "depMins": 732,
+      "durationMins": 65,
+      "depTime": "12:12",
+      "arrTime": "13:17",
+      "status": "On Time"
+    },
+    {
+      "id": "2026-11-01-2A249-DACCXB",
+      "flightNumber": "2A249",
+      "airlineId": "AWA",
+      "airlineName": "Air Astra",
+      "color": "#00A8E8",
+      "routeCode": "DAC-CXB",
+      "routeType": "Domestic",
+      "origin": "DAC",
+      "originCity": "Dhaka",
+      "originCoords": [
+        90.3978,
+        23.8433
+      ],
+      "dest": "CXB",
+      "destCity": "Cox's Bazar",
+      "destCoords": [
+        91.9639,
+        21.4522
+      ],
+      "aircraft": "ATR 72-600",
+      "passengers": 54,
+      "capacity": 72,
+      "fareBdt": 5360,
+      "depMins": 881,
+      "durationMins": 65,
+      "depTime": "14:41",
+      "arrTime": "15:46",
+      "status": "On Time"
+    },
+    {
+      "id": "2026-11-01-2A250-CXBDAC",
+      "flightNumber": "2A250",
+      "airlineId": "AWA",
+      "airlineName": "Air Astra",
+      "color": "#00A8E8",
+      "routeCode": "CXB-DAC",
+      "routeType": "Domestic",
+      "origin": "CXB",
+      "originCity": "Cox's Bazar",
+      "originCoords": [
+        91.9639,
+        21.4522
+      ],
+      "dest": "DAC",
+      "destCity": "Dhaka",
+      "destCoords": [
+        90.3978,
+        23.8433
+      ],
+      "aircraft": "ATR 72-600",
+      "passengers": 50,
+      "capacity": 72,
+      "fareBdt": 5610,
+      "depMins": 1001,
+      "durationMins": 65,
+      "depTime": "16:41",
+      "arrTime": "18:01",
+      "status": "Delayed"
+    },
+    {
+      "id": "2026-11-01-2A251-DACCXB",
+      "flightNumber": "2A251",
+      "airlineId": "AWA",
+      "airlineName": "Air Astra",
+      "color": "#00A8E8",
+      "routeCode": "DAC-CXB",
+      "routeType": "Domestic",
+      "origin": "DAC",
+      "originCity": "Dhaka",
+      "originCoords": [
+        90.3978,
+        23.8433
+      ],
+      "dest": "CXB",
+      "destCity": "Cox's Bazar",
+      "destCoords": [
+        91.9639,
+        21.4522
+      ],
+      "aircraft": "ATR 72-600",
+      "passengers": 55,
+      "capacity": 72,
+      "fareBdt": 6030,
+      "depMins": 1028,
+      "durationMins": 65,
+      "depTime": "17:08",
+      "arrTime": "18:13",
+      "status": "On Time"
+    },
+    {
+      "id": "2026-11-01-2A252-CXBDAC",
+      "flightNumber": "2A252",
+      "airlineId": "AWA",
+      "airlineName": "Air Astra",
+      "color": "#00A8E8",
+      "routeCode": "CXB-DAC",
+      "routeType": "Domestic",
+      "origin": "CXB",
+      "originCity": "Cox's Bazar",
+      "originCoords": [
+        91.9639,
+        21.4522
+      ],
+      "dest": "DAC",
+      "destCity": "Dhaka",
+      "destCoords": [
+        90.3978,
+        23.8433
+      ],
+      "aircraft": "ATR 72-600",
+      "passengers": 62,
+      "capacity": 72,
+      "fareBdt": 6000,
+      "depMins": 1167,
+      "durationMins": 65,
+      "depTime": "19:27",
+      "arrTime": "20:32",
+      "status": "On Time"
+    },
+    {
+      "id": "2026-11-01-2A253-DACCGP",
+      "flightNumber": "2A253",
+      "airlineId": "AWA",
+      "airlineName": "Air Astra",
+      "color": "#00A8E8",
+      "routeCode": "DAC-CGP",
+      "routeType": "Domestic",
+      "origin": "DAC",
+      "originCity": "Dhaka",
+      "originCoords": [
+        90.3978,
+        23.8433
+      ],
+      "dest": "CGP",
+      "destCity": "Chattogram",
+      "destCoords": [
+        91.8133,
+        22.2496
+      ],
+      "aircraft": "ATR 72-600",
+      "passengers": 57,
+      "capacity": 72,
+      "fareBdt": 4130,
+      "depMins": 486,
+      "durationMins": 55,
+      "depTime": "08:06",
+      "arrTime": "09:01",
+      "status": "On Time"
+    },
+    {
+      "id": "2026-11-01-2A254-CGPDAC",
+      "flightNumber": "2A254",
+      "airlineId": "AWA",
+      "airlineName": "Air Astra",
+      "color": "#00A8E8",
+      "routeCode": "CGP-DAC",
+      "routeType": "Domestic",
+      "origin": "CGP",
+      "originCity": "Chattogram",
+      "originCoords": [
+        91.8133,
+        22.2496
+      ],
+      "dest": "DAC",
+      "destCity": "Dhaka",
+      "destCoords": [
+        90.3978,
+        23.8433
+      ],
+      "aircraft": "ATR 72-600",
+      "passengers": 61,
+      "capacity": 72,
+      "fareBdt": 4370,
+      "depMins": 603,
+      "durationMins": 55,
+      "depTime": "10:03",
+      "arrTime": "10:58",
+      "status": "On Time"
+    },
+    {
+      "id": "2026-11-01-2A255-DACCGP",
+      "flightNumber": "2A255",
+      "airlineId": "AWA",
+      "airlineName": "Air Astra",
+      "color": "#00A8E8",
+      "routeCode": "DAC-CGP",
+      "routeType": "Domestic",
+      "origin": "DAC",
+      "originCity": "Dhaka",
+      "originCoords": [
+        90.3978,
+        23.8433
+      ],
+      "dest": "CGP",
+      "destCity": "Chattogram",
+      "destCoords": [
+        91.8133,
+        22.2496
+      ],
+      "aircraft": "ATR 72-600",
+      "passengers": 63,
+      "capacity": 72,
+      "fareBdt": 5050,
+      "depMins": 806,
+      "durationMins": 55,
+      "depTime": "13:26",
+      "arrTime": "14:21",
+      "status": "On Time"
+    },
+    {
+      "id": "2026-11-01-2A256-CGPDAC",
+      "flightNumber": "2A256",
+      "airlineId": "AWA",
+      "airlineName": "Air Astra",
+      "color": "#00A8E8",
+      "routeCode": "CGP-DAC",
+      "routeType": "Domestic",
+      "origin": "CGP",
+      "originCity": "Chattogram",
+      "originCoords": [
+        91.8133,
+        22.2496
+      ],
+      "dest": "DAC",
+      "destCity": "Dhaka",
+      "destCoords": [
+        90.3978,
+        23.8433
+      ],
+      "aircraft": "ATR 72-600",
+      "passengers": 46,
+      "capacity": 72,
+      "fareBdt": 4520,
+      "depMins": 931,
+      "durationMins": 55,
+      "depTime": "15:31",
+      "arrTime": "16:26",
+      "status": "On Time"
+    },
+    {
+      "id": "2026-11-01-2A257-DACCGP",
+      "flightNumber": "2A257",
+      "airlineId": "AWA",
+      "airlineName": "Air Astra",
+      "color": "#00A8E8",
+      "routeCode": "DAC-CGP",
+      "routeType": "Domestic",
+      "origin": "DAC",
+      "originCity": "Dhaka",
+      "originCoords": [
+        90.3978,
+        23.8433
+      ],
+      "dest": "CGP",
+      "destCity": "Chattogram",
+      "destCoords": [
+        91.8133,
+        22.2496
+      ],
+      "aircraft": "ATR 72-600",
+      "passengers": 65,
+      "capacity": 72,
+      "fareBdt": 5150,
+      "depMins": 1109,
+      "durationMins": 55,
+      "depTime": "18:29",
+      "arrTime": "19:24",
+      "status": "On Time"
+    },
+    {
+      "id": "2026-11-01-2A258-CGPDAC",
+      "flightNumber": "2A258",
+      "airlineId": "AWA",
+      "airlineName": "Air Astra",
+      "color": "#00A8E8",
+      "routeCode": "CGP-DAC",
+      "routeType": "Domestic",
+      "origin": "CGP",
+      "originCity": "Chattogram",
+      "originCoords": [
+        91.8133,
+        22.2496
+      ],
+      "dest": "DAC",
+      "destCity": "Dhaka",
+      "destCoords": [
+        90.3978,
+        23.8433
+      ],
+      "aircraft": "ATR 72-600",
+      "passengers": 60,
+      "capacity": 72,
+      "fareBdt": 4280,
+      "depMins": 1218,
+      "durationMins": 55,
+      "depTime": "20:18",
+      "arrTime": "21:13",
+      "status": "On Time"
+    },
+    {
+      "id": "2026-11-01-2A259-DACZYL",
+      "flightNumber": "2A259",
+      "airlineId": "AWA",
+      "airlineName": "Air Astra",
+      "color": "#00A8E8",
+      "routeCode": "DAC-ZYL",
+      "routeType": "Domestic",
+      "origin": "DAC",
+      "originCity": "Dhaka",
+      "originCoords": [
+        90.3978,
+        23.8433
+      ],
+      "dest": "ZYL",
+      "destCity": "Sylhet",
+      "destCoords": [
+        91.8668,
+        24.9632
+      ],
+      "aircraft": "ATR 72-600",
+      "passengers": 60,
+      "capacity": 72,
+      "fareBdt": 4080,
+      "depMins": 558,
+      "durationMins": 50,
+      "depTime": "09:18",
+      "arrTime": "10:43",
+      "status": "Delayed"
+    },
+    {
+      "id": "2026-11-01-2A260-ZYLDAC",
+      "flightNumber": "2A260",
+      "airlineId": "AWA",
+      "airlineName": "Air Astra",
+      "color": "#00A8E8",
+      "routeCode": "ZYL-DAC",
+      "routeType": "Domestic",
+      "origin": "ZYL",
+      "originCity": "Sylhet",
+      "originCoords": [
+        91.8668,
+        24.9632
+      ],
+      "dest": "DAC",
+      "destCity": "Dhaka",
+      "destCoords": [
+        90.3978,
+        23.8433
+      ],
+      "aircraft": "ATR 72-600",
+      "passengers": 47,
+      "capacity": 72,
+      "fareBdt": 4500,
+      "depMins": 673,
+      "durationMins": 50,
+      "depTime": "11:13",
+      "arrTime": "12:03",
+      "status": "On Time"
+    },
+    {
+      "id": "2026-11-01-2A261-DACZYL",
+      "flightNumber": "2A261",
+      "airlineId": "AWA",
+      "airlineName": "Air Astra",
+      "color": "#00A8E8",
+      "routeCode": "DAC-ZYL",
+      "routeType": "Domestic",
+      "origin": "DAC",
+      "originCity": "Dhaka",
+      "originCoords": [
+        90.3978,
+        23.8433
+      ],
+      "dest": "ZYL",
+      "destCity": "Sylhet",
+      "destCoords": [
+        91.8668,
+        24.9632
+      ],
+      "aircraft": "ATR 72-600",
+      "passengers": 56,
+      "capacity": 72,
+      "fareBdt": 4870,
+      "depMins": 993,
+      "durationMins": 50,
+      "depTime": "16:33",
+      "arrTime": "17:23",
+      "status": "On Time"
+    },
+    {
+      "id": "2026-11-01-2A262-ZYLDAC",
+      "flightNumber": "2A262",
+      "airlineId": "AWA",
+      "airlineName": "Air Astra",
+      "color": "#00A8E8",
+      "routeCode": "ZYL-DAC",
+      "routeType": "Domestic",
+      "origin": "ZYL",
+      "originCity": "Sylhet",
+      "originCoords": [
+        91.8668,
+        24.9632
+      ],
+      "dest": "DAC",
+      "destCity": "Dhaka",
+      "destCoords": [
+        90.3978,
+        23.8433
+      ],
+      "aircraft": "ATR 72-600",
+      "passengers": 47,
+      "capacity": 72,
+      "fareBdt": 4880,
+      "depMins": 1090,
+      "durationMins": 50,
+      "depTime": "18:10",
+      "arrTime": "19:00",
+      "status": "On Time"
+    },
+    {
+      "id": "2026-11-01-2A263-DACSPD",
+      "flightNumber": "2A263",
+      "airlineId": "AWA",
+      "airlineName": "Air Astra",
+      "color": "#00A8E8",
+      "routeCode": "DAC-SPD",
+      "routeType": "Domestic",
+      "origin": "DAC",
+      "originCity": "Dhaka",
+      "originCoords": [
+        90.3978,
+        23.8433
+      ],
+      "dest": "SPD",
+      "destCity": "Saidpur",
+      "destCoords": [
+        88.9089,
+        25.7592
+      ],
+      "aircraft": "ATR 72-600",
+      "passengers": 51,
+      "capacity": 72,
+      "fareBdt": 4970,
+      "depMins": 445,
+      "durationMins": 60,
+      "depTime": "07:25",
+      "arrTime": "09:00",
+      "status": "Delayed"
+    },
+    {
+      "id": "2026-11-01-2A264-SPDDAC",
+      "flightNumber": "2A264",
+      "airlineId": "AWA",
+      "airlineName": "Air Astra",
+      "color": "#00A8E8",
+      "routeCode": "SPD-DAC",
+      "routeType": "Domestic",
+      "origin": "SPD",
+      "originCity": "Saidpur",
+      "originCoords": [
+        88.9089,
+        25.7592
+      ],
+      "dest": "DAC",
+      "destCity": "Dhaka",
+      "destCoords": [
+        90.3978,
+        23.8433
+      ],
+      "aircraft": "ATR 72-600",
+      "passengers": 54,
+      "capacity": 72,
+      "fareBdt": 4960,
+      "depMins": 547,
+      "durationMins": 60,
+      "depTime": "09:07",
+      "arrTime": "10:07",
+      "status": "On Time"
+    },
+    {
+      "id": "2026-11-01-2A265-DACSPD",
+      "flightNumber": "2A265",
+      "airlineId": "AWA",
+      "airlineName": "Air Astra",
+      "color": "#00A8E8",
+      "routeCode": "DAC-SPD",
+      "routeType": "Domestic",
+      "origin": "DAC",
+      "originCity": "Dhaka",
+      "originCoords": [
+        90.3978,
+        23.8433
+      ],
+      "dest": "SPD",
+      "destCity": "Saidpur",
+      "destCoords": [
+        88.9089,
+        25.7592
+      ],
+      "aircraft": "ATR 72-600",
+      "passengers": 59,
+      "capacity": 72,
+      "fareBdt": 4670,
+      "depMins": 933,
+      "durationMins": 60,
+      "depTime": "15:33",
+      "arrTime": "16:48",
+      "status": "Delayed"
+    },
+    {
+      "id": "2026-11-01-2A266-SPDDAC",
+      "flightNumber": "2A266",
+      "airlineId": "AWA",
+      "airlineName": "Air Astra",
+      "color": "#00A8E8",
+      "routeCode": "SPD-DAC",
+      "routeType": "Domestic",
+      "origin": "SPD",
+      "originCity": "Saidpur",
+      "originCoords": [
+        88.9089,
+        25.7592
+      ],
+      "dest": "DAC",
+      "destCity": "Dhaka",
+      "destCoords": [
+        90.3978,
+        23.8433
+      ],
+      "aircraft": "ATR 72-600",
+      "passengers": 49,
+      "capacity": 72,
+      "fareBdt": 5030,
+      "depMins": 1040,
+      "durationMins": 60,
+      "depTime": "17:20",
+      "arrTime": "18:20",
+      "status": "On Time"
+    },
+    {
+      "id": "2026-11-01-VQ267-DACCGP",
+      "flightNumber": "VQ267",
+      "airlineId": "NVQ",
+      "airlineName": "NOVOAIR",
+      "color": "#F58220",
+      "routeCode": "DAC-CGP",
+      "routeType": "Domestic",
+      "origin": "DAC",
+      "originCity": "Dhaka",
+      "originCoords": [
+        90.3978,
+        23.8433
+      ],
+      "dest": "CGP",
+      "destCity": "Chattogram",
+      "destCoords": [
+        91.8133,
+        22.2496
+      ],
+      "aircraft": "ATR 72-500",
+      "passengers": 44,
+      "capacity": 68,
+      "fareBdt": 4880,
+      "depMins": 449,
+      "durationMins": 55,
+      "depTime": "07:29",
+      "arrTime": "08:34",
+      "status": "On Time"
+    },
+    {
+      "id": "2026-11-01-VQ268-CGPDAC",
+      "flightNumber": "VQ268",
+      "airlineId": "NVQ",
+      "airlineName": "NOVOAIR",
+      "color": "#F58220",
+      "routeCode": "CGP-DAC",
+      "routeType": "Domestic",
+      "origin": "CGP",
+      "originCity": "Chattogram",
+      "originCoords": [
+        91.8133,
+        22.2496
+      ],
+      "dest": "DAC",
+      "destCity": "Dhaka",
+      "destCoords": [
+        90.3978,
+        23.8433
+      ],
+      "aircraft": "ATR 72-500",
+      "passengers": 45,
+      "capacity": 68,
+      "fareBdt": 4790,
+      "depMins": 560,
+      "durationMins": 55,
+      "depTime": "09:20",
+      "arrTime": "10:15",
+      "status": "On Time"
+    },
+    {
+      "id": "2026-11-01-VQ269-DACCGP",
+      "flightNumber": "VQ269",
+      "airlineId": "NVQ",
+      "airlineName": "NOVOAIR",
+      "color": "#F58220",
+      "routeCode": "DAC-CGP",
+      "routeType": "Domestic",
+      "origin": "DAC",
+      "originCity": "Dhaka",
+      "originCoords": [
+        90.3978,
+        23.8433
+      ],
+      "dest": "CGP",
+      "destCity": "Chattogram",
+      "destCoords": [
+        91.8133,
+        22.2496
+      ],
+      "aircraft": "ATR 72-500",
+      "passengers": 50,
+      "capacity": 68,
+      "fareBdt": 4300,
+      "depMins": 752,
+      "durationMins": 55,
+      "depTime": "12:32",
+      "arrTime": "13:27",
+      "status": "On Time"
+    },
+    {
+      "id": "2026-11-01-VQ270-CGPDAC",
+      "flightNumber": "VQ270",
+      "airlineId": "NVQ",
+      "airlineName": "NOVOAIR",
+      "color": "#F58220",
+      "routeCode": "CGP-DAC",
+      "routeType": "Domestic",
+      "origin": "CGP",
+      "originCity": "Chattogram",
+      "originCoords": [
+        91.8133,
+        22.2496
+      ],
+      "dest": "DAC",
+      "destCity": "Dhaka",
+      "destCoords": [
+        90.3978,
+        23.8433
+      ],
+      "aircraft": "ATR 72-500",
+      "passengers": 49,
+      "capacity": 68,
+      "fareBdt": 4690,
+      "depMins": 856,
+      "durationMins": 55,
+      "depTime": "14:16",
+      "arrTime": "15:11",
+      "status": "On Time"
+    },
+    {
+      "id": "2026-11-01-VQ271-DACCGP",
+      "flightNumber": "VQ271",
+      "airlineId": "NVQ",
+      "airlineName": "NOVOAIR",
+      "color": "#F58220",
+      "routeCode": "DAC-CGP",
+      "routeType": "Domestic",
+      "origin": "DAC",
+      "originCity": "Dhaka",
+      "originCoords": [
+        90.3978,
+        23.8433
+      ],
+      "dest": "CGP",
+      "destCity": "Chattogram",
+      "destCoords": [
+        91.8133,
+        22.2496
+      ],
+      "aircraft": "ATR 72-500",
+      "passengers": 62,
+      "capacity": 68,
+      "fareBdt": 5070,
+      "depMins": 1114,
+      "durationMins": 55,
+      "depTime": "18:34",
+      "arrTime": "19:29",
+      "status": "On Time"
+    },
+    {
+      "id": "2026-11-01-VQ272-CGPDAC",
+      "flightNumber": "VQ272",
+      "airlineId": "NVQ",
+      "airlineName": "NOVOAIR",
+      "color": "#F58220",
+      "routeCode": "CGP-DAC",
+      "routeType": "Domestic",
+      "origin": "CGP",
+      "originCity": "Chattogram",
+      "originCoords": [
+        91.8133,
+        22.2496
+      ],
+      "dest": "DAC",
+      "destCity": "Dhaka",
+      "destCoords": [
+        90.3978,
+        23.8433
+      ],
+      "aircraft": "ATR 72-500",
+      "passengers": 56,
+      "capacity": 68,
+      "fareBdt": 4800,
+      "depMins": 1245,
+      "durationMins": 55,
+      "depTime": "20:45",
+      "arrTime": "21:40",
+      "status": "On Time"
+    },
+    {
+      "id": "2026-11-01-VQ273-DACCXB",
+      "flightNumber": "VQ273",
+      "airlineId": "NVQ",
+      "airlineName": "NOVOAIR",
+      "color": "#F58220",
+      "routeCode": "DAC-CXB",
+      "routeType": "Domestic",
+      "origin": "DAC",
+      "originCity": "Dhaka",
+      "originCoords": [
+        90.3978,
+        23.8433
+      ],
+      "dest": "CXB",
+      "destCity": "Cox's Bazar",
+      "destCoords": [
+        91.9639,
+        21.4522
+      ],
+      "aircraft": "ATR 72-500",
+      "passengers": 48,
+      "capacity": 68,
+      "fareBdt": 6240,
+      "depMins": 522,
+      "durationMins": 65,
+      "depTime": "08:42",
+      "arrTime": "10:02",
+      "status": "Delayed"
+    },
+    {
+      "id": "2026-11-01-VQ274-CXBDAC",
+      "flightNumber": "VQ274",
+      "airlineId": "NVQ",
+      "airlineName": "NOVOAIR",
+      "color": "#F58220",
+      "routeCode": "CXB-DAC",
+      "routeType": "Domestic",
+      "origin": "CXB",
+      "originCity": "Cox's Bazar",
+      "originCoords": [
+        91.9639,
+        21.4522
+      ],
+      "dest": "DAC",
+      "destCity": "Dhaka",
+      "destCoords": [
+        90.3978,
+        23.8433
+      ],
+      "aircraft": "ATR 72-500",
+      "passengers": 46,
+      "capacity": 68,
+      "fareBdt": 5450,
+      "depMins": 606,
+      "durationMins": 65,
+      "depTime": "10:06",
+      "arrTime": "11:11",
+      "status": "On Time"
+    },
+    {
+      "id": "2026-11-01-VQ275-DACCXB",
+      "flightNumber": "VQ275",
+      "airlineId": "NVQ",
+      "airlineName": "NOVOAIR",
+      "color": "#F58220",
+      "routeCode": "DAC-CXB",
+      "routeType": "Domestic",
+      "origin": "DAC",
+      "originCity": "Dhaka",
+      "originCoords": [
+        90.3978,
+        23.8433
+      ],
+      "dest": "CXB",
+      "destCity": "Cox's Bazar",
+      "destCoords": [
+        91.9639,
+        21.4522
+      ],
+      "aircraft": "ATR 72-500",
+      "passengers": 56,
+      "capacity": 68,
+      "fareBdt": 6190,
+      "depMins": 793,
+      "durationMins": 65,
+      "depTime": "13:13",
+      "arrTime": "14:18",
+      "status": "On Time"
+    },
+    {
+      "id": "2026-11-01-VQ276-CXBDAC",
+      "flightNumber": "VQ276",
+      "airlineId": "NVQ",
+      "airlineName": "NOVOAIR",
+      "color": "#F58220",
+      "routeCode": "CXB-DAC",
+      "routeType": "Domestic",
+      "origin": "CXB",
+      "originCity": "Cox's Bazar",
+      "originCoords": [
+        91.9639,
+        21.4522
+      ],
+      "dest": "DAC",
+      "destCity": "Dhaka",
+      "destCoords": [
+        90.3978,
+        23.8433
+      ],
+      "aircraft": "ATR 72-500",
+      "passengers": 48,
+      "capacity": 68,
+      "fareBdt": 6260,
+      "depMins": 945,
+      "durationMins": 65,
+      "depTime": "15:45",
+      "arrTime": "16:50",
+      "status": "On Time"
+    },
+    {
+      "id": "2026-11-01-VQ277-DACCXB",
+      "flightNumber": "VQ277",
+      "airlineId": "NVQ",
+      "airlineName": "NOVOAIR",
+      "color": "#F58220",
+      "routeCode": "DAC-CXB",
+      "routeType": "Domestic",
+      "origin": "DAC",
+      "originCity": "Dhaka",
+      "originCoords": [
+        90.3978,
+        23.8433
+      ],
+      "dest": "CXB",
+      "destCity": "Cox's Bazar",
+      "destCoords": [
+        91.9639,
+        21.4522
+      ],
+      "aircraft": "ATR 72-500",
+      "passengers": 59,
+      "capacity": 68,
+      "fareBdt": 5150,
+      "depMins": 963,
+      "durationMins": 65,
+      "depTime": "16:03",
+      "arrTime": "17:08",
+      "status": "On Time"
+    },
+    {
+      "id": "2026-11-01-VQ278-CXBDAC",
+      "flightNumber": "VQ278",
+      "airlineId": "NVQ",
+      "airlineName": "NOVOAIR",
+      "color": "#F58220",
+      "routeCode": "CXB-DAC",
+      "routeType": "Domestic",
+      "origin": "CXB",
+      "originCity": "Cox's Bazar",
+      "originCoords": [
+        91.9639,
+        21.4522
+      ],
+      "dest": "DAC",
+      "destCity": "Dhaka",
+      "destCoords": [
+        90.3978,
+        23.8433
+      ],
+      "aircraft": "ATR 72-500",
+      "passengers": 46,
+      "capacity": 68,
+      "fareBdt": 6350,
+      "depMins": 1085,
+      "durationMins": 65,
+      "depTime": "18:05",
+      "arrTime": "19:10",
+      "status": "On Time"
+    },
+    {
+      "id": "2026-11-01-VQ279-DACJSR",
+      "flightNumber": "VQ279",
+      "airlineId": "NVQ",
+      "airlineName": "NOVOAIR",
+      "color": "#F58220",
+      "routeCode": "DAC-JSR",
+      "routeType": "Domestic",
+      "origin": "DAC",
+      "originCity": "Dhaka",
+      "originCoords": [
+        90.3978,
+        23.8433
+      ],
+      "dest": "JSR",
+      "destCity": "Jashore",
+      "destCoords": [
+        89.1608,
+        23.1838
+      ],
+      "aircraft": "ATR 72-500",
+      "passengers": 51,
+      "capacity": 68,
+      "fareBdt": 3980,
+      "depMins": 550,
+      "durationMins": 45,
+      "depTime": "09:10",
+      "arrTime": "09:55",
+      "status": "On Time"
+    },
+    {
+      "id": "2026-11-01-VQ280-JSRDAC",
+      "flightNumber": "VQ280",
+      "airlineId": "NVQ",
+      "airlineName": "NOVOAIR",
+      "color": "#F58220",
+      "routeCode": "JSR-DAC",
+      "routeType": "Domestic",
+      "origin": "JSR",
+      "originCity": "Jashore",
+      "originCoords": [
+        89.1608,
+        23.1838
+      ],
+      "dest": "DAC",
+      "destCity": "Dhaka",
+      "destCoords": [
+        90.3978,
+        23.8433
+      ],
+      "aircraft": "ATR 72-500",
+      "passengers": 60,
+      "capacity": 68,
+      "fareBdt": 4860,
+      "depMins": 688,
+      "durationMins": 45,
+      "depTime": "11:28",
+      "arrTime": "12:13",
+      "status": "On Time"
+    },
+    {
+      "id": "2026-11-01-VQ281-DACJSR",
+      "flightNumber": "VQ281",
+      "airlineId": "NVQ",
+      "airlineName": "NOVOAIR",
+      "color": "#F58220",
+      "routeCode": "DAC-JSR",
+      "routeType": "Domestic",
+      "origin": "DAC",
+      "originCity": "Dhaka",
+      "originCoords": [
+        90.3978,
+        23.8433
+      ],
+      "dest": "JSR",
+      "destCity": "Jashore",
+      "destCoords": [
+        89.1608,
+        23.1838
+      ],
+      "aircraft": "ATR 72-500",
+      "passengers": 54,
+      "capacity": 68,
+      "fareBdt": 4390,
+      "depMins": 994,
+      "durationMins": 45,
+      "depTime": "16:34",
+      "arrTime": "17:54",
+      "status": "Delayed"
+    },
+    {
+      "id": "2026-11-01-VQ282-JSRDAC",
+      "flightNumber": "VQ282",
+      "airlineId": "NVQ",
+      "airlineName": "NOVOAIR",
+      "color": "#F58220",
+      "routeCode": "JSR-DAC",
+      "routeType": "Domestic",
+      "origin": "JSR",
+      "originCity": "Jashore",
+      "originCoords": [
+        89.1608,
+        23.1838
+      ],
+      "dest": "DAC",
+      "destCity": "Dhaka",
+      "destCoords": [
+        90.3978,
+        23.8433
+      ],
+      "aircraft": "ATR 72-500",
+      "passengers": 50,
+      "capacity": 68,
+      "fareBdt": 4890,
+      "depMins": 1082,
+      "durationMins": 45,
+      "depTime": "18:02",
+      "arrTime": "18:47",
+      "status": "On Time"
+    },
+    {
+      "id": "2026-11-01-VQ283-DACSPD",
+      "flightNumber": "VQ283",
+      "airlineId": "NVQ",
+      "airlineName": "NOVOAIR",
+      "color": "#F58220",
+      "routeCode": "DAC-SPD",
+      "routeType": "Domestic",
+      "origin": "DAC",
+      "originCity": "Dhaka",
+      "originCoords": [
+        90.3978,
+        23.8433
+      ],
+      "dest": "SPD",
+      "destCity": "Saidpur",
+      "destCoords": [
+        88.9089,
+        25.7592
+      ],
+      "aircraft": "ATR 72-500",
+      "passengers": 48,
+      "capacity": 68,
+      "fareBdt": 4550,
+      "depMins": 482,
+      "durationMins": 60,
+      "depTime": "08:02",
+      "arrTime": "09:02",
+      "status": "On Time"
+    },
+    {
+      "id": "2026-11-01-VQ284-SPDDAC",
+      "flightNumber": "VQ284",
+      "airlineId": "NVQ",
+      "airlineName": "NOVOAIR",
+      "color": "#F58220",
+      "routeCode": "SPD-DAC",
+      "routeType": "Domestic",
+      "origin": "SPD",
+      "originCity": "Saidpur",
+      "originCoords": [
+        88.9089,
+        25.7592
+      ],
+      "dest": "DAC",
+      "destCity": "Dhaka",
+      "destCoords": [
+        90.3978,
+        23.8433
+      ],
+      "aircraft": "ATR 72-500",
+      "passengers": 61,
+      "capacity": 68,
+      "fareBdt": 5260,
+      "depMins": 622,
+      "durationMins": 60,
+      "depTime": "10:22",
+      "arrTime": "11:47",
+      "status": "Delayed"
+    },
+    {
+      "id": "2026-11-01-VQ285-DACSPD",
+      "flightNumber": "VQ285",
+      "airlineId": "NVQ",
+      "airlineName": "NOVOAIR",
+      "color": "#F58220",
+      "routeCode": "DAC-SPD",
+      "routeType": "Domestic",
+      "origin": "DAC",
+      "originCity": "Dhaka",
+      "originCoords": [
+        90.3978,
+        23.8433
+      ],
+      "dest": "SPD",
+      "destCity": "Saidpur",
+      "destCoords": [
+        88.9089,
+        25.7592
+      ],
+      "aircraft": "ATR 72-500",
+      "passengers": 60,
+      "capacity": 68,
+      "fareBdt": 4460,
+      "depMins": 915,
+      "durationMins": 60,
+      "depTime": "15:15",
+      "arrTime": "16:30",
+      "status": "Delayed"
+    },
+    {
+      "id": "2026-11-01-VQ286-SPDDAC",
+      "flightNumber": "VQ286",
+      "airlineId": "NVQ",
+      "airlineName": "NOVOAIR",
+      "color": "#F58220",
+      "routeCode": "SPD-DAC",
+      "routeType": "Domestic",
+      "origin": "SPD",
+      "originCity": "Saidpur",
+      "originCoords": [
+        88.9089,
+        25.7592
+      ],
+      "dest": "DAC",
+      "destCity": "Dhaka",
+      "destCoords": [
+        90.3978,
+        23.8433
+      ],
+      "aircraft": "ATR 72-500",
+      "passengers": 50,
+      "capacity": 68,
+      "fareBdt": 5470,
+      "depMins": 1030,
+      "durationMins": 60,
+      "depTime": "17:10",
+      "arrTime": "18:10",
+      "status": "On Time"
+    },
+    {
+      "id": "2026-11-01-VQ287-DACBZL",
+      "flightNumber": "VQ287",
+      "airlineId": "NVQ",
+      "airlineName": "NOVOAIR",
+      "color": "#F58220",
+      "routeCode": "DAC-BZL",
+      "routeType": "Domestic",
+      "origin": "DAC",
+      "originCity": "Dhaka",
+      "originCoords": [
+        90.3978,
+        23.8433
+      ],
+      "dest": "BZL",
+      "destCity": "Barishal",
+      "destCoords": [
+        90.3012,
+        22.801
+      ],
+      "aircraft": "ATR 72-500",
+      "passengers": 58,
+      "capacity": 68,
+      "fareBdt": 3920,
+      "depMins": 702,
+      "durationMins": 45,
+      "depTime": "11:42",
+      "arrTime": "12:27",
+      "status": "On Time"
+    },
+    {
+      "id": "2026-11-01-VQ288-BZLDAC",
+      "flightNumber": "VQ288",
+      "airlineId": "NVQ",
+      "airlineName": "NOVOAIR",
+      "color": "#F58220",
+      "routeCode": "BZL-DAC",
+      "routeType": "Domestic",
+      "origin": "BZL",
+      "originCity": "Barishal",
+      "originCoords": [
+        90.3012,
+        22.801
+      ],
+      "dest": "DAC",
+      "destCity": "Dhaka",
+      "destCoords": [
+        90.3978,
+        23.8433
+      ],
+      "aircraft": "ATR 72-500",
+      "passengers": 48,
+      "capacity": 68,
+      "fareBdt": 4590,
+      "depMins": 795,
+      "durationMins": 45,
+      "depTime": "13:15",
+      "arrTime": "14:25",
+      "status": "Delayed"
+    },
+    {
+      "id": "2026-11-01-BS289-DACCCU",
+      "flightNumber": "BS289",
+      "airlineId": "UBG",
+      "airlineName": "US-Bangla Airlines",
+      "color": "#0052A5",
+      "routeCode": "DAC-CCU",
+      "routeType": "International",
+      "origin": "DAC",
+      "originCity": "Dhaka",
+      "originCoords": [
+        90.3978,
+        23.8433
+      ],
+      "dest": "CCU",
+      "destCity": "Kolkata",
+      "destCoords": [
+        88.4467,
+        22.6547
+      ],
+      "aircraft": "Boeing 737-800",
+      "passengers": 140,
+      "capacity": 164,
+      "fareBdt": 13640,
+      "depMins": 569,
+      "durationMins": 55,
+      "depTime": "09:29",
+      "arrTime": "10:24",
+      "status": "On Time"
+    },
+    {
+      "id": "2026-11-01-BS290-CCUDAC",
+      "flightNumber": "BS290",
+      "airlineId": "UBG",
+      "airlineName": "US-Bangla Airlines",
+      "color": "#0052A5",
+      "routeCode": "CCU-DAC",
+      "routeType": "International",
+      "origin": "CCU",
+      "originCity": "Kolkata",
+      "originCoords": [
+        88.4467,
+        22.6547
+      ],
+      "dest": "DAC",
+      "destCity": "Dhaka",
+      "destCoords": [
+        90.3978,
+        23.8433
+      ],
+      "aircraft": "Boeing 737-800",
+      "passengers": 114,
+      "capacity": 164,
+      "fareBdt": 13970,
+      "depMins": 682,
+      "durationMins": 55,
+      "depTime": "11:22",
+      "arrTime": "12:17",
+      "status": "On Time"
+    },
+    {
+      "id": "2026-11-01-BS291-DACCCU",
+      "flightNumber": "BS291",
+      "airlineId": "UBG",
+      "airlineName": "US-Bangla Airlines",
+      "color": "#0052A5",
+      "routeCode": "DAC-CCU",
+      "routeType": "International",
+      "origin": "DAC",
+      "originCity": "Dhaka",
+      "originCoords": [
+        90.3978,
+        23.8433
+      ],
+      "dest": "CCU",
+      "destCity": "Kolkata",
+      "destCoords": [
+        88.4467,
+        22.6547
+      ],
+      "aircraft": "Boeing 737-800",
+      "passengers": 128,
+      "capacity": 164,
+      "fareBdt": 15100,
+      "depMins": 964,
+      "durationMins": 55,
+      "depTime": "16:04",
+      "arrTime": "16:59",
+      "status": "On Time"
+    },
+    {
+      "id": "2026-11-01-BS292-CCUDAC",
+      "flightNumber": "BS292",
+      "airlineId": "UBG",
+      "airlineName": "US-Bangla Airlines",
+      "color": "#0052A5",
+      "routeCode": "CCU-DAC",
+      "routeType": "International",
+      "origin": "CCU",
+      "originCity": "Kolkata",
+      "originCoords": [
+        88.4467,
+        22.6547
+      ],
+      "dest": "DAC",
+      "destCity": "Dhaka",
+      "destCoords": [
+        90.3978,
+        23.8433
+      ],
+      "aircraft": "Boeing 737-800",
+      "passengers": 147,
+      "capacity": 164,
+      "fareBdt": 13290,
+      "depMins": 1097,
+      "durationMins": 55,
+      "depTime": "18:17",
+      "arrTime": "19:32",
+      "status": "Delayed"
+    },
+    {
+      "id": "2026-11-01-BS293-DACMAA",
+      "flightNumber": "BS293",
+      "airlineId": "UBG",
+      "airlineName": "US-Bangla Airlines",
+      "color": "#0052A5",
+      "routeCode": "DAC-MAA",
+      "routeType": "International",
+      "origin": "DAC",
+      "originCity": "Dhaka",
+      "originCoords": [
+        90.3978,
+        23.8433
+      ],
+      "dest": "MAA",
+      "destCity": "Chennai",
+      "destCoords": [
+        80.1709,
+        12.9941
+      ],
+      "aircraft": "Boeing 737-800",
+      "passengers": 149,
+      "capacity": 164,
+      "fareBdt": 27770,
+      "depMins": 616,
+      "durationMins": 175,
+      "depTime": "10:16",
+      "arrTime": "13:11",
+      "status": "On Time"
+    },
+    {
+      "id": "2026-11-01-BS294-MAADAC",
+      "flightNumber": "BS294",
+      "airlineId": "UBG",
+      "airlineName": "US-Bangla Airlines",
+      "color": "#0052A5",
+      "routeCode": "MAA-DAC",
+      "routeType": "International",
+      "origin": "MAA",
+      "originCity": "Chennai",
+      "originCoords": [
+        80.1709,
+        12.9941
+      ],
+      "dest": "DAC",
+      "destCity": "Dhaka",
+      "destCoords": [
+        90.3978,
+        23.8433
+      ],
+      "aircraft": "Boeing 737-800",
+      "passengers": 120,
+      "capacity": 164,
+      "fareBdt": 32900,
+      "depMins": 791,
+      "durationMins": 175,
+      "depTime": "13:11",
+      "arrTime": "16:06",
+      "status": "On Time"
+    },
+    {
+      "id": "2026-11-01-BS295-DACMLE",
+      "flightNumber": "BS295",
+      "airlineId": "UBG",
+      "airlineName": "US-Bangla Airlines",
+      "color": "#0052A5",
+      "routeCode": "DAC-MLE",
+      "routeType": "International",
+      "origin": "DAC",
+      "originCity": "Dhaka",
+      "originCoords": [
+        90.3978,
+        23.8433
+      ],
+      "dest": "MLE",
+      "destCity": "Mal\u00e9",
+      "destCoords": [
+        73.5291,
+        4.1918
+      ],
+      "aircraft": "Boeing 737-800",
+      "passengers": 122,
+      "capacity": 164,
+      "fareBdt": 48800,
+      "depMins": 507,
+      "durationMins": 250,
+      "depTime": "08:27",
+      "arrTime": "12:47",
+      "status": "On Time"
+    },
+    {
+      "id": "2026-11-01-BS296-MLEDAC",
+      "flightNumber": "BS296",
+      "airlineId": "UBG",
+      "airlineName": "US-Bangla Airlines",
+      "color": "#0052A5",
+      "routeCode": "MLE-DAC",
+      "routeType": "International",
+      "origin": "MLE",
+      "originCity": "Mal\u00e9",
+      "originCoords": [
+        73.5291,
+        4.1918
+      ],
+      "dest": "DAC",
+      "destCity": "Dhaka",
+      "destCoords": [
+        90.3978,
+        23.8433
+      ],
+      "aircraft": "Boeing 737-800",
+      "passengers": 136,
+      "capacity": 164,
+      "fareBdt": 42660,
+      "depMins": 818,
+      "durationMins": 250,
+      "depTime": "13:38",
+      "arrTime": "17:48",
+      "status": "On Time"
+    },
+    {
+      "id": "2026-11-01-BS297-DACBKK",
+      "flightNumber": "BS297",
+      "airlineId": "UBG",
+      "airlineName": "US-Bangla Airlines",
+      "color": "#0052A5",
+      "routeCode": "DAC-BKK",
+      "routeType": "International",
+      "origin": "DAC",
+      "originCity": "Dhaka",
+      "originCoords": [
+        90.3978,
+        23.8433
+      ],
+      "dest": "BKK",
+      "destCity": "Bangkok",
+      "destCoords": [
+        100.7501,
+        13.69
+      ],
+      "aircraft": "Boeing 737-800",
+      "passengers": 138,
+      "capacity": 164,
+      "fareBdt": 34070,
+      "depMins": 694,
+      "durationMins": 155,
+      "depTime": "11:34",
+      "arrTime": "14:09",
+      "status": "On Time"
+    },
+    {
+      "id": "2026-11-01-BS298-BKKDAC",
+      "flightNumber": "BS298",
+      "airlineId": "UBG",
+      "airlineName": "US-Bangla Airlines",
+      "color": "#0052A5",
+      "routeCode": "BKK-DAC",
+      "routeType": "International",
+      "origin": "BKK",
+      "originCity": "Bangkok",
+      "originCoords": [
+        100.7501,
+        13.69
+      ],
+      "dest": "DAC",
+      "destCity": "Dhaka",
+      "destCoords": [
+        90.3978,
+        23.8433
+      ],
+      "aircraft": "Boeing 737-800",
+      "passengers": 108,
+      "capacity": 164,
+      "fareBdt": 34030,
+      "depMins": 883,
+      "durationMins": 155,
+      "depTime": "14:43",
+      "arrTime": "17:18",
+      "status": "On Time"
+    },
+    {
+      "id": "2026-11-01-BS299-DACKUL",
+      "flightNumber": "BS299",
+      "airlineId": "UBG",
+      "airlineName": "US-Bangla Airlines",
+      "color": "#0052A5",
+      "routeCode": "DAC-KUL",
+      "routeType": "International",
+      "origin": "DAC",
+      "originCity": "Dhaka",
+      "originCoords": [
+        90.3978,
+        23.8433
+      ],
+      "dest": "KUL",
+      "destCity": "Kuala Lumpur",
+      "destCoords": [
+        101.7072,
+        2.7456
+      ],
+      "aircraft": "Airbus A330-300",
+      "passengers": 379,
+      "capacity": 436,
+      "fareBdt": 45030,
+      "depMins": 801,
+      "durationMins": 240,
+      "depTime": "13:21",
+      "arrTime": "17:21",
+      "status": "On Time"
+    },
+    {
+      "id": "2026-11-01-BS300-KULDAC",
+      "flightNumber": "BS300",
+      "airlineId": "UBG",
+      "airlineName": "US-Bangla Airlines",
+      "color": "#0052A5",
+      "routeCode": "KUL-DAC",
+      "routeType": "International",
+      "origin": "KUL",
+      "originCity": "Kuala Lumpur",
+      "originCoords": [
+        101.7072,
+        2.7456
+      ],
+      "dest": "DAC",
+      "destCity": "Dhaka",
+      "destCoords": [
+        90.3978,
+        23.8433
+      ],
+      "aircraft": "Airbus A330-300",
+      "passengers": 315,
+      "capacity": 436,
+      "fareBdt": 42050,
+      "depMins": 1119,
+      "durationMins": 240,
+      "depTime": "18:39",
+      "arrTime": "22:39",
+      "status": "On Time"
+    },
+    {
+      "id": "2026-11-01-BS301-DACSIN",
+      "flightNumber": "BS301",
+      "airlineId": "UBG",
+      "airlineName": "US-Bangla Airlines",
+      "color": "#0052A5",
+      "routeCode": "DAC-SIN",
+      "routeType": "International",
+      "origin": "DAC",
+      "originCity": "Dhaka",
+      "originCoords": [
+        90.3978,
+        23.8433
+      ],
+      "dest": "SIN",
+      "destCity": "Singapore",
+      "destCoords": [
+        103.9915,
+        1.3644
+      ],
+      "aircraft": "Boeing 737-800",
+      "passengers": 111,
+      "capacity": 164,
+      "fareBdt": 45270,
+      "depMins": 1345,
+      "durationMins": 255,
+      "depTime": "22:25",
+      "arrTime": "02:40",
+      "status": "On Time"
+    },
+    {
+      "id": "2026-11-01-BS302-SINDAC",
+      "flightNumber": "BS302",
+      "airlineId": "UBG",
+      "airlineName": "US-Bangla Airlines",
+      "color": "#0052A5",
+      "routeCode": "SIN-DAC",
+      "routeType": "International",
+      "origin": "SIN",
+      "originCity": "Singapore",
+      "originCoords": [
+        103.9915,
+        1.3644
+      ],
+      "dest": "DAC",
+      "destCity": "Dhaka",
+      "destCoords": [
+        90.3978,
+        23.8433
+      ],
+      "aircraft": "Boeing 737-800",
+      "passengers": 138,
+      "capacity": 164,
+      "fareBdt": 42750,
+      "depMins": 224,
+      "durationMins": 255,
+      "depTime": "03:44",
+      "arrTime": "08:44",
+      "status": "Delayed"
+    },
+    {
+      "id": "2026-11-01-BS303-DACCAN",
+      "flightNumber": "BS303",
+      "airlineId": "UBG",
+      "airlineName": "US-Bangla Airlines",
+      "color": "#0052A5",
+      "routeCode": "DAC-CAN",
+      "routeType": "International",
+      "origin": "DAC",
+      "originCity": "Dhaka",
+      "originCoords": [
+        90.3978,
+        23.8433
+      ],
+      "dest": "CAN",
+      "destCity": "Guangzhou",
+      "destCoords": [
+        113.2988,
+        23.3924
+      ],
+      "aircraft": "Airbus A330-300",
+      "passengers": 377,
+      "capacity": 436,
+      "fareBdt": 57960,
+      "depMins": 1296,
+      "durationMins": 235,
+      "depTime": "21:36",
+      "arrTime": "01:31",
+      "status": "On Time"
+    },
+    {
+      "id": "2026-11-01-BS304-CANDAC",
+      "flightNumber": "BS304",
+      "airlineId": "UBG",
+      "airlineName": "US-Bangla Airlines",
+      "color": "#0052A5",
+      "routeCode": "CAN-DAC",
+      "routeType": "International",
+      "origin": "CAN",
+      "originCity": "Guangzhou",
+      "originCoords": [
+        113.2988,
+        23.3924
+      ],
+      "dest": "DAC",
+      "destCity": "Dhaka",
+      "destCoords": [
+        90.3978,
+        23.8433
+      ],
+      "aircraft": "Airbus A330-300",
+      "passengers": 372,
+      "capacity": 436,
+      "fareBdt": 62050,
+      "depMins": 79,
+      "durationMins": 235,
+      "depTime": "01:19",
+      "arrTime": "05:14",
+      "status": "On Time"
+    },
+    {
+      "id": "2026-11-01-BS305-DACDXB",
+      "flightNumber": "BS305",
+      "airlineId": "UBG",
+      "airlineName": "US-Bangla Airlines",
+      "color": "#0052A5",
+      "routeCode": "DAC-DXB",
+      "routeType": "International",
+      "origin": "DAC",
+      "originCity": "Dhaka",
+      "originCoords": [
+        90.3978,
+        23.8433
+      ],
+      "dest": "DXB",
+      "destCity": "Dubai",
+      "destCoords": [
+        55.3657,
+        25.2532
+      ],
+      "aircraft": "Airbus A330-300",
+      "passengers": 359,
+      "capacity": 436,
+      "fareBdt": 65820,
+      "depMins": 1160,
+      "durationMins": 320,
+      "depTime": "19:20",
+      "arrTime": "00:40",
+      "status": "On Time"
+    },
+    {
+      "id": "2026-11-01-BS306-DXBDAC",
+      "flightNumber": "BS306",
+      "airlineId": "UBG",
+      "airlineName": "US-Bangla Airlines",
+      "color": "#0052A5",
+      "routeCode": "DXB-DAC",
+      "routeType": "International",
+      "origin": "DXB",
+      "originCity": "Dubai",
+      "originCoords": [
+        55.3657,
+        25.2532
+      ],
+      "dest": "DAC",
+      "destCity": "Dhaka",
+      "destCoords": [
+        90.3978,
+        23.8433
+      ],
+      "aircraft": "Airbus A330-300",
+      "passengers": 299,
+      "capacity": 436,
+      "fareBdt": 59600,
+      "depMins": 89,
+      "durationMins": 320,
+      "depTime": "01:29",
+      "arrTime": "07:34",
+      "status": "Delayed"
+    },
+    {
+      "id": "2026-11-01-BS307-DACDOH",
+      "flightNumber": "BS307",
+      "airlineId": "UBG",
+      "airlineName": "US-Bangla Airlines",
+      "color": "#0052A5",
+      "routeCode": "DAC-DOH",
+      "routeType": "International",
+      "origin": "DAC",
+      "originCity": "Dhaka",
+      "originCoords": [
+        90.3978,
+        23.8433
+      ],
+      "dest": "DOH",
+      "destCity": "Doha",
+      "destCoords": [
+        51.6081,
+        25.2731
+      ],
+      "aircraft": "Boeing 737-800",
+      "passengers": 120,
+      "capacity": 164,
+      "fareBdt": 68950,
+      "depMins": 1112,
+      "durationMins": 330,
+      "depTime": "18:32",
+      "arrTime": "00:02",
+      "status": "On Time"
+    },
+    {
+      "id": "2026-11-01-BS308-DOHDAC",
+      "flightNumber": "BS308",
+      "airlineId": "UBG",
+      "airlineName": "US-Bangla Airlines",
+      "color": "#0052A5",
+      "routeCode": "DOH-DAC",
+      "routeType": "International",
+      "origin": "DOH",
+      "originCity": "Doha",
+      "originCoords": [
+        51.6081,
+        25.2731
+      ],
+      "dest": "DAC",
+      "destCity": "Dhaka",
+      "destCoords": [
+        90.3978,
+        23.8433
+      ],
+      "aircraft": "Boeing 737-800",
+      "passengers": 135,
+      "capacity": 164,
+      "fareBdt": 60460,
+      "depMins": 42,
+      "durationMins": 330,
+      "depTime": "00:42",
+      "arrTime": "06:12",
+      "status": "On Time"
+    },
+    {
+      "id": "2026-11-01-BS309-DACMCT",
+      "flightNumber": "BS309",
+      "airlineId": "UBG",
+      "airlineName": "US-Bangla Airlines",
+      "color": "#0052A5",
+      "routeCode": "DAC-MCT",
+      "routeType": "International",
+      "origin": "DAC",
+      "originCity": "Dhaka",
+      "originCoords": [
+        90.3978,
+        23.8433
+      ],
+      "dest": "MCT",
+      "destCity": "Muscat",
+      "destCoords": [
+        58.2844,
+        23.5933
+      ],
+      "aircraft": "Boeing 737-800",
+      "passengers": 116,
+      "capacity": 164,
+      "fareBdt": 57770,
+      "depMins": 1212,
+      "durationMins": 300,
+      "depTime": "20:12",
+      "arrTime": "01:12",
+      "status": "On Time"
+    },
+    {
+      "id": "2026-11-01-BS310-MCTDAC",
+      "flightNumber": "BS310",
+      "airlineId": "UBG",
+      "airlineName": "US-Bangla Airlines",
+      "color": "#0052A5",
+      "routeCode": "MCT-DAC",
+      "routeType": "International",
+      "origin": "MCT",
+      "originCity": "Muscat",
+      "originCoords": [
+        58.2844,
+        23.5933
+      ],
+      "dest": "DAC",
+      "destCity": "Dhaka",
+      "destCoords": [
+        90.3978,
+        23.8433
+      ],
+      "aircraft": "Boeing 737-800",
+      "passengers": 125,
+      "capacity": 164,
+      "fareBdt": 63070,
+      "depMins": 129,
+      "durationMins": 300,
+      "depTime": "02:09",
+      "arrTime": "07:19",
+      "status": "On Time"
+    },
+    {
+      "id": "2026-11-01-BS311-DACSHJ",
+      "flightNumber": "BS311",
+      "airlineId": "UBG",
+      "airlineName": "US-Bangla Airlines",
+      "color": "#0052A5",
+      "routeCode": "DAC-SHJ",
+      "routeType": "International",
+      "origin": "DAC",
+      "originCity": "Dhaka",
+      "originCoords": [
+        90.3978,
+        23.8433
+      ],
+      "dest": "SHJ",
+      "destCity": "Sharjah",
+      "destCoords": [
+        55.5172,
+        25.3286
+      ],
+      "aircraft": "Boeing 737-800",
+      "passengers": 122,
+      "capacity": 164,
+      "fareBdt": 61110,
+      "depMins": 96,
+      "durationMins": 325,
+      "depTime": "01:36",
+      "arrTime": "07:01",
+      "status": "On Time"
+    },
+    {
+      "id": "2026-11-01-BS312-SHJDAC",
+      "flightNumber": "BS312",
+      "airlineId": "UBG",
+      "airlineName": "US-Bangla Airlines",
+      "color": "#0052A5",
+      "routeCode": "SHJ-DAC",
+      "routeType": "International",
+      "origin": "SHJ",
+      "originCity": "Sharjah",
+      "originCoords": [
+        55.5172,
+        25.3286
+      ],
+      "dest": "DAC",
+      "destCity": "Dhaka",
+      "destCoords": [
+        90.3978,
+        23.8433
+      ],
+      "aircraft": "Boeing 737-800",
+      "passengers": 135,
+      "capacity": 164,
+      "fareBdt": 67950,
+      "depMins": 432,
+      "durationMins": 325,
+      "depTime": "07:12",
+      "arrTime": "12:37",
+      "status": "On Time"
+    },
+    {
+      "id": "2026-11-01-BS313-DACAUH",
+      "flightNumber": "BS313",
+      "airlineId": "UBG",
+      "airlineName": "US-Bangla Airlines",
+      "color": "#0052A5",
+      "routeCode": "DAC-AUH",
+      "routeType": "International",
+      "origin": "DAC",
+      "originCity": "Dhaka",
+      "originCoords": [
+        90.3978,
+        23.8433
+      ],
+      "dest": "AUH",
+      "destCity": "Abu Dhabi",
+      "destCoords": [
+        54.6511,
+        24.433
+      ],
+      "aircraft": "Boeing 737-800",
+      "passengers": 141,
+      "capacity": 164,
+      "fareBdt": 66540,
+      "depMins": 126,
+      "durationMins": 325,
+      "depTime": "02:06",
+      "arrTime": "07:31",
+      "status": "On Time"
+    },
+    {
+      "id": "2026-11-01-BS314-AUHDAC",
+      "flightNumber": "BS314",
+      "airlineId": "UBG",
+      "airlineName": "US-Bangla Airlines",
+      "color": "#0052A5",
+      "routeCode": "AUH-DAC",
+      "routeType": "International",
+      "origin": "AUH",
+      "originCity": "Abu Dhabi",
+      "originCoords": [
+        54.6511,
+        24.433
+      ],
+      "dest": "DAC",
+      "destCity": "Dhaka",
+      "destCoords": [
+        90.3978,
+        23.8433
+      ],
+      "aircraft": "Boeing 737-800",
+      "passengers": 130,
+      "capacity": 164,
+      "fareBdt": 69690,
+      "depMins": 507,
+      "durationMins": 325,
+      "depTime": "08:27",
+      "arrTime": "13:52",
+      "status": "On Time"
+    },
+    {
+      "id": "2026-11-01-BS315-DACJED",
+      "flightNumber": "BS315",
+      "airlineId": "UBG",
+      "airlineName": "US-Bangla Airlines",
+      "color": "#0052A5",
+      "routeCode": "DAC-JED",
+      "routeType": "International",
+      "origin": "DAC",
+      "originCity": "Dhaka",
+      "originCoords": [
+        90.3978,
+        23.8433
+      ],
+      "dest": "JED",
+      "destCity": "Jeddah",
+      "destCoords": [
+        39.1565,
+        21.6796
+      ],
+      "aircraft": "Airbus A330-300",
+      "passengers": 334,
+      "capacity": 436,
+      "fareBdt": 86460,
+      "depMins": 907,
+      "durationMins": 410,
+      "depTime": "15:07",
+      "arrTime": "21:57",
+      "status": "On Time"
+    },
+    {
+      "id": "2026-11-01-BS316-JEDDAC",
+      "flightNumber": "BS316",
+      "airlineId": "UBG",
+      "airlineName": "US-Bangla Airlines",
+      "color": "#0052A5",
+      "routeCode": "JED-DAC",
+      "routeType": "International",
+      "origin": "JED",
+      "originCity": "Jeddah",
+      "originCoords": [
+        39.1565,
+        21.6796
+      ],
+      "dest": "DAC",
+      "destCity": "Dhaka",
+      "destCoords": [
+        90.3978,
+        23.8433
+      ],
+      "aircraft": "Airbus A330-300",
+      "passengers": 316,
+      "capacity": 436,
+      "fareBdt": 90730,
+      "depMins": 1349,
+      "durationMins": 410,
+      "depTime": "22:29",
+      "arrTime": "05:19",
+      "status": "On Time"
+    },
+    {
+      "id": "2026-11-01-BS317-DACRUH",
+      "flightNumber": "BS317",
+      "airlineId": "UBG",
+      "airlineName": "US-Bangla Airlines",
+      "color": "#0052A5",
+      "routeCode": "DAC-RUH",
+      "routeType": "International",
+      "origin": "DAC",
+      "originCity": "Dhaka",
+      "originCoords": [
+        90.3978,
+        23.8433
+      ],
+      "dest": "RUH",
+      "destCity": "Riyadh",
+      "destCoords": [
+        46.6988,
+        24.9576
+      ],
+      "aircraft": "Airbus A330-300",
+      "passengers": 329,
+      "capacity": 436,
+      "fareBdt": 85360,
+      "depMins": 1048,
+      "durationMins": 370,
+      "depTime": "17:28",
+      "arrTime": "00:13",
+      "status": "Delayed"
+    },
+    {
+      "id": "2026-11-01-BS318-RUHDAC",
+      "flightNumber": "BS318",
+      "airlineId": "UBG",
+      "airlineName": "US-Bangla Airlines",
+      "color": "#0052A5",
+      "routeCode": "RUH-DAC",
+      "routeType": "International",
+      "origin": "RUH",
+      "originCity": "Riyadh",
+      "originCoords": [
+        46.6988,
+        24.9576
+      ],
+      "dest": "DAC",
+      "destCity": "Dhaka",
+      "destCoords": [
+        90.3978,
+        23.8433
+      ],
+      "aircraft": "Airbus A330-300",
+      "passengers": 298,
+      "capacity": 436,
+      "fareBdt": 84570,
+      "depMins": 39,
+      "durationMins": 370,
+      "depTime": "00:39",
+      "arrTime": "06:49",
+      "status": "On Time"
+    }
+  ]
+}

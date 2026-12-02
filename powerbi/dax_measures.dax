@@ -1,0 +1,72 @@
+// ============================================================================
+// Bangladesh Airlines (US-Bangla, Air Astra, NOVOAIR) - Power BI DAX Measures
+// ============================================================================
+
+// --- 1. Core KPIs (from flights_daily) ---
+
+Total Flights =
+COUNTROWS(flights_daily)
+
+Total Passengers =
+SUM(flights_daily[passengers])
+
+Total Seat Capacity =
+SUM(flights_daily[seat_capacity])
+
+Avg Load Factor % =
+DIVIDE([Total Passengers], [Total Seat Capacity], 0)
+
+On-Time Flights =
+CALCULATE(
+    COUNTROWS(flights_daily),
+    flights_daily[status] = "On Time"
+)
+
+On-Time Performance % =
+DIVIDE([On-Time Flights], [Total Flights], 0)
+
+Avg Delay (Mins) =
+AVERAGE(flights_daily[delay_mins])
+
+Estimated Revenue (BDT) =
+SUMX(
+    flights_daily,
+    flights_daily[passengers] * flights_daily[total_fare_bdt]
+)
+
+Estimated Revenue (Crore BDT) =
+DIVIDE([Estimated Revenue (BDT)], 10000000, 0)
+
+Avg Ticket Fare (BDT) =
+AVERAGE(flights_daily[total_fare_bdt])
+
+
+// --- 2. Live Radar / Animation KPIs (from flight_animation_frames) ---
+
+Active Flights in Air =
+DISTINCTCOUNT(flight_animation_frames[flight_id])
+
+Passengers Currently Airborne =
+SUM(flight_animation_frames[passengers])
+
+Avg Cruise Altitude (ft) =
+AVERAGE(flight_animation_frames[altitude_ft])
+
+Avg Ground Speed (km/h) =
+AVERAGE(flight_animation_frames[speed_kmh])
+
+Current Frame Time =
+SELECTEDVALUE(flight_animation_frames[frame_time], "All Day")
+
+
+// --- 3. Airline Brand Color Helper (for Conditional Formatting) ---
+
+Airline Brand Color =
+SWITCH(
+    SELECTEDVALUE(airlines[airline_id]),
+    "UBG", "#0052A5",
+    "AWA", "#00A8E8",
+    "NVQ", "#F58220",
+    "#64748B"
+)
+

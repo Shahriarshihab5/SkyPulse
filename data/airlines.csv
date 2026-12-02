@@ -1,0 +1,4 @@
+airline_id,airline_name,iata_code,icao_code,fleet_size,primary_aircraft,brand_color_hex,accent_color_hex,headquarters
+UBG,US-Bangla Airlines,BS,UBG,24,ATR 72-600 / B737-800 / A330-300,#0052A5,#E31837,"Dhaka, Bangladesh"
+AWA,Air Astra,2A,AWA,6,ATR 72-600,#00A8E8,#003459,"Dhaka, Bangladesh"
+NVQ,NOVOAIR,VQ,NVQ,5,ATR 72-500 / ATR 72-600,#F58220,#1B365D,"Dhaka, Bangladesh"

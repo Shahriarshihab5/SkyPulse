@@ -1,0 +1,16 @@
+# Dependencies & Build Outputs
+node_modules/
+react-dashboard/node_modules/
+react-dashboard/dist/
+.vite/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Environment & OS
+.env
+.env.local
+.DS_Store
+Thumbs.db

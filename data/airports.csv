@@ -1,0 +1,23 @@
+iata_code,airport_name,city,country,region_type,latitude,longitude
+DAC,Hazrat Shahjalal International Airport,Dhaka,Bangladesh,Domestic,23.8433,90.3978
+CGP,Shah Amanat International Airport,Chattogram,Bangladesh,Domestic,22.2496,91.8133
+CXB,Cox's Bazar Airport,Cox's Bazar,Bangladesh,Domestic,21.4522,91.9639
+ZYL,Osmani International Airport,Sylhet,Bangladesh,Domestic,24.9632,91.8668
+SPD,Saidpur Airport,Saidpur,Bangladesh,Domestic,25.7592,88.9089
+JSR,Jashore Airport,Jashore,Bangladesh,Domestic,23.1838,89.1608
+RJH,Shah Makhdum Airport,Rajshahi,Bangladesh,Domestic,24.4372,88.6165
+BZL,Barishal Airport,Barishal,Bangladesh,Domestic,22.801,90.3012
+CCU,Netaji Subhas Chandra Bose International,Kolkata,India,International,22.6547,88.4467
+MAA,Chennai International Airport,Chennai,India,International,12.9941,80.1709
+MLE,Velana International Airport,Malé,Maldives,International,4.1918,73.5291
+MCT,Muscat International Airport,Muscat,Oman,International,23.5933,58.2844
+DOH,Hamad International Airport,Doha,Qatar,International,25.2731,51.6081
+DXB,Dubai International Airport,Dubai,UAE,International,25.2532,55.3657
+SHJ,Sharjah International Airport,Sharjah,UAE,International,25.3286,55.5172
+AUH,Zayed International Airport,Abu Dhabi,UAE,International,24.433,54.6511
+JED,King Abdulaziz International Airport,Jeddah,Saudi Arabia,International,21.6796,39.1565
+RUH,King Khalid International Airport,Riyadh,Saudi Arabia,International,24.9576,46.6988
+KUL,Kuala Lumpur International Airport,Kuala Lumpur,Malaysia,International,2.7456,101.7072
+SIN,Singapore Changi Airport,Singapore,Singapore,International,1.3644,103.9915
+BKK,Suvarnabhumi Airport,Bangkok,Thailand,International,13.69,100.7501
+CAN,Guangzhou Baiyun International Airport,Guangzhou,China,International,23.3924,113.2988
